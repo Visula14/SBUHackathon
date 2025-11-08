@@ -88,7 +88,12 @@ class ClassieEvalsScraper:
                         self.session.cookies.set_cookie(c)
                     except Exception:
                         # fallback: add as simple name/value
-                        self.session.cookies.set(c.name, c.value, domain=c.domain, path=c.path)
+                        val = c.value if c.value is not None else ""
+                        try:
+                            self.session.cookies.set(c.name, val, domain=c.domain, path=c.path)
+                        except Exception:
+                            # last resort: set without attributes
+                            self.session.cookies.set(c.name, val)
                 logger.info(f"Loaded cookies from {cookies_path} into session.")
                 if self.debug:
                     logger.info(f"Session cookies after load: {self.session.cookies.get_dict()}")
