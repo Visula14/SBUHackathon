@@ -39589,3 +39589,51 @@
 2025-11-08 18:35:46,493 - DEBUG - No table found for grade distribution.
 2025-11-08 18:35:46,494 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
 2025-11-08 18:35:46,495 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,248 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,249 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,249 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,252 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,252 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,252 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,384 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,386 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,387 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,389 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,389 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,390 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,411 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,412 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,412 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,417 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,418 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,418 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,421 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,422 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,423 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,425 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,425 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,425 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,430 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,432 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,432 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,461 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,462 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,462 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,912 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,913 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,914 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,917 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,917 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,918 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,919 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,920 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,920 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,922 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,923 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,923 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,937 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,939 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,939 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:35:48,941 - DEBUG - No table found for grade distribution.
+2025-11-08 18:35:48,942 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:35:48,942 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
