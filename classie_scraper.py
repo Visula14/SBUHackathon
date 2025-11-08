@@ -182,7 +182,8 @@ class ClassieEvalsScraper:
 
     def _write_csv_row(self, row: Dict[str, Any], filename: str = "classie_evaluations.csv") -> None:
         header = [
-            "Course Code", "Course Name", "URL", "Page", "Link Index", "Total Students",
+            "Course Code", "Course Prefix", "Course Number", "Course Section", "Season", "Year",
+            "Course Name", "Instructor", "URL", "Page", "Link Index", "Total Students",
             "Grade A", "Grade A-", "Grade B+", "Grade B", "Grade B-",
             "Grade C+", "Grade C", "Grade C-", "Grade D", "Grade F",
             "Overall Mean", "Overall StdDev", "Overall Responses",
@@ -204,7 +205,13 @@ class ClassieEvalsScraper:
                 attend = evals.get("attendance", {})
                 csv_row = [
                     row.get("course_code") or "",
+                    row.get("course_prefix") or "",
+                    row.get("course_number") or "",
+                    row.get("course_section") or "",
+                    row.get("season") or "",
+                    row.get("year") or "",
                     row.get("course_name") or "",
+                    row.get("instructor") or "",
                     row.get("url") or "",
                     row.get("page") or "",
                     row.get("link_index") or "",
@@ -219,30 +226,6 @@ class ClassieEvalsScraper:
                 writer.writerow(csv_row)
         except Exception as e:
             logger.error(f"Failed to append row to CSV {filename}: {e}")
-
-    def _open_firefox_window(self, url: str) -> bool:
-        """Attempt to open Firefox new window to url. Returns True if command executed."""
-        try:
-            # Try common install paths on Windows
-            paths = [
-                r"C:\Program Files\Mozilla Firefox\firefox.exe",
-                r"C:\Program Files (x86)\Mozilla Firefox\firefox.exe",
-            ]
-            for p in paths:
-                if os.path.exists(p):
-                    subprocess.Popen([p, "-new-window", url])
-                    return True
-            # fallback to webbrowser
-            try:
-                webbrowser.get("firefox").open_new(url)
-                return True
-            except Exception:
-                # final fallback: open default browser
-                webbrowser.open_new(url)
-                return True
-        except Exception as e:
-            logger.warning(f"Failed to open Firefox window: {e}")
-            return False
 
     def scrape_range_to_csv(self, start_page: int, end_page: int, csv_filename: str = "classie_evaluations.csv") -> None:
         """Scrape listing pages from start_page..end_page (inclusive) and append results to csv_filename.
@@ -399,17 +382,59 @@ class ClassieEvalsScraper:
                             "num_improvement_comments": 0,
                         }
                         h1 = soup.find("h1")
+                        # Prefer URL-based extraction for prefix/number/section when available
+                        try:
+                            from urllib.parse import urlparse
+                            p = urlparse(link)
+                            parts = [seg for seg in p.path.split('/') if seg]
+                            if 'Section' in parts and 'details' in parts:
+                                i = parts.index('details')
+                                if len(parts) > i + 3:
+                                    prefix = parts[i+1]
+                                    number = parts[i+2]
+                                    section = parts[i+3]
+                                    out['course_prefix'] = prefix.upper()
+                                    out['course_number'] = number
+                                    out['course_section'] = section
+                                    out['course_code'] = f"{prefix.upper()}{number}"
+                        except Exception:
+                            pass
+                        # Prefer structured fields: H2 => course title, H3 => instructor
+                        h2 = soup.find("h2")
+                        h3 = soup.find("h3")
+                        if h2:
+                            out["course_name"] = h2.get_text(strip=True)
+                        if h3:
+                            out["instructor"] = h3.get_text(strip=True)
+
                         if h1:
-                            title_text = h1.get_text(strip=True)
-                            if " - " in title_text:
-                                parts = title_text.split(" - ", 1)
-                                out["course_code"] = parts[0].strip()
-                                out["course_name"] = parts[1].strip()
+                            title_text = h1.get_text(" ", strip=True)
+                            compact = re.sub(r"\s+", "", title_text)
+                            m = re.search(r"([A-Z]{2,5})(\d{3})[- ]?(\d{2})", compact, re.IGNORECASE)
+                            if m:
+                                prefix = m.group(1).upper()
+                                number = m.group(2)
+                                section = m.group(3)
+                                out["course_prefix"] = prefix
+                                out["course_number"] = number
+                                out["course_section"] = section
+                                out["course_code"] = f"{prefix}{number}"
+                                # If course title wasn't found in H2, fall back to remaining H1 tokens
+                                if not out.get("course_name"):
+                                    # Deduce name from H1 by removing the code token
+                                    rest = re.sub(re.escape(m.group(0)), "", compact)
+                                    out["course_name"] = rest or out.get("course_name")
                             else:
-                                tokens = title_text.split()
-                                if tokens:
-                                    out["course_code"] = tokens[0]
-                                    out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
+                                # Fallback: split H1 on ' - '
+                                if " - " in title_text:
+                                    parts = title_text.split(" - ", 1)
+                                    out["course_code"] = parts[0].strip()
+                                    out["course_name"] = parts[1].strip()
+                                else:
+                                    tokens = title_text.split()
+                                    if tokens:
+                                        out["course_code"] = tokens[0]
+                                        out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
 
                         grades = self.extract_grade_distribution(soup)
                         out["grades"] = grades
@@ -572,12 +597,12 @@ class ClassieEvalsScraper:
 
         try:
             def find_metrics_near(label_regex: str) -> Dict[str, Any]:
-                m = re.search(rf"(?i)(?:{label_regex}).{{0,150}}", text)
+                m = re.search(rf"(?i)(?:{label_regex}).{{0,200}}", text)
                 if not m:
                     return {}
                 excerpt = m.group(0)
                 mean_m = re.search(r"Mean[:\s]*([0-9]+\.[0-9]+|[0-9]+|[A-F][+-]?)", excerpt, re.IGNORECASE)
-                std_m = re.search(r"(Std Dev|Std\. Dev|Standard Deviation)[:\s]*([0-9]+\.[0-9]+|[0-9]+)", excerpt, re.IGNORECASE)
+                std_m = re.search(r"(Std Dev|Std\\. Dev|Standard Deviation)[:\s]*([0-9]+\.[0-9]+|[0-9]+)", excerpt, re.IGNORECASE)
                 resp_m = re.search(r"(Responses|Number responded|N)[:\s]*([0-9]+)", excerpt, re.IGNORECASE)
                 out: Dict[str, Any] = {}
                 if mean_m:
@@ -585,8 +610,49 @@ class ClassieEvalsScraper:
                 if std_m:
                     out["std_dev"] = std_m.group(2)
                 if resp_m:
-                    out["responses"] = int(resp_m.group(2))
+                    try:
+                        out["responses"] = int(resp_m.group(2))
+                    except Exception:
+                        out["responses"] = None
                 return out
+
+            # Try DOM-based heading lookup for study hours (more robust for pages like the sample)
+            def find_metrics_by_heading(keywords: List[str]) -> Dict[str, Any]:
+                # Look for elements whose text mentions the given keywords (case-insensitive)
+                for el in soup.find_all(["h2", "h3", "h4", "strong", "p", "div"]):
+                    try:
+                        txt = el.get_text(" ", strip=True)
+                    except Exception:
+                        txt = ""
+                    if not txt:
+                        continue
+                    low = txt.lower()
+                    if all(k.lower() in low for k in keywords) or any(k.lower() in low for k in keywords):
+                        # collect nearby text (siblings and next elements)
+                        nearby = txt
+                        sib = el.find_next_siblings(limit=6)
+                        for s in sib:
+                            try:
+                                nearby += "\n" + s.get_text(" ", strip=True)
+                            except Exception:
+                                continue
+                        # search for mean/std/responses in the nearby text
+                        mean_m = re.search(r"Mean[:\s]*([0-9]+\.[0-9]+|[0-9]+)", nearby, re.IGNORECASE)
+                        std_m = re.search(r"(Std Dev|Std\. Dev|Standard Deviation)[:\s]*([0-9]+\.[0-9]+|[0-9]+)", nearby, re.IGNORECASE)
+                        resp_m = re.search(r"(Responses|Number responded|N)[:\s]*([0-9]+)", nearby, re.IGNORECASE)
+                        out2: Dict[str, Any] = {}
+                        if mean_m:
+                            out2["mean"] = mean_m.group(1)
+                        if std_m:
+                            out2["std_dev"] = std_m.group(2)
+                        if resp_m:
+                            try:
+                                out2["responses"] = int(resp_m.group(2))
+                            except Exception:
+                                out2["responses"] = None
+                        if out2:
+                            return out2
+                return {}
 
             overall_candidates = [r"Overall Course Grade", r"Overall Grade", r"Course grade", r"Grade distribution"]
             for cand in overall_candidates:
@@ -595,11 +661,12 @@ class ClassieEvalsScraper:
                     metrics["overall_grade"].update(data)
                     break
 
-            data = find_metrics_near(r"Study hours|How many hours")
+            # Study hours: try heading-first (DOM), then fallback to text search with broader keywords
+            data = find_metrics_by_heading(["hours", "study"]) or find_metrics_near(r"Study hours|How many hours|Hours Spent|Hours Studying|Hours Studying Per Week|Hours Spent Weekly")
             if data:
                 metrics["study_hours"].update(data)
 
-            data = find_metrics_near(r"Attendance|Class attendance")
+            data = find_metrics_by_heading(["attendance"]) or find_metrics_near(r"Attendance|Class attendance")
             if data:
                 metrics["attendance"].update(data)
 
@@ -697,17 +764,41 @@ class ClassieEvalsScraper:
             soup = BeautifulSoup(resp.text, "lxml")
 
             h1 = soup.find("h1")
+            # Prefer structured fields: H2 => course title, H3 => instructor
+            h2 = soup.find("h2")
+            h3 = soup.find("h3")
+            if h2:
+                out["course_name"] = h2.get_text(strip=True)
+            if h3:
+                out["instructor"] = h3.get_text(strip=True)
+
             if h1:
-                title_text = h1.get_text(strip=True)
-                if " - " in title_text:
-                    parts = title_text.split(" - ", 1)
-                    out["course_code"] = parts[0].strip()
-                    out["course_name"] = parts[1].strip()
+                title_text = h1.get_text(" ", strip=True)
+                compact = re.sub(r"\s+", "", title_text)
+                m = re.search(r"([A-Z]{2,5})(\d{3})[- ]?(\d{2})", compact, re.IGNORECASE)
+                if m:
+                    prefix = m.group(1).upper()
+                    number = m.group(2)
+                    section = m.group(3)
+                    out["course_prefix"] = prefix
+                    out["course_number"] = number
+                    out["course_section"] = section
+                    out["course_code"] = f"{prefix}{number}"
+                    # If course title wasn't found in H2, fall back to remaining H1 tokens
+                    if not out.get("course_name"):
+                        rest = re.sub(re.escape(m.group(0)), "", compact)
+                        out["course_name"] = rest or out.get("course_name")
                 else:
-                    tokens = title_text.split()
-                    if tokens:
-                        out["course_code"] = tokens[0]
-                        out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
+                    # Fallback: split H1 on ' - '
+                    if " - " in title_text:
+                        parts = title_text.split(" - ", 1)
+                        out["course_code"] = parts[0].strip()
+                        out["course_name"] = parts[1].strip()
+                    else:
+                        tokens = title_text.split()
+                        if tokens:
+                            out["course_code"] = tokens[0]
+                            out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
             else:
                 logger.debug("No H1 title found on course page.")
 

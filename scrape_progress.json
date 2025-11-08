@@ -1,7 +1,14 @@
 {
   "checkpoint": {
-    "page": 2,
-    "link_index": 0
+    "page": [
+      "https",
+      "classie-evals.stonybrook.edu",
+      "/Section/details/AAS/209/01/LEC/1168/94271",
+      "",
+      "",
+      ""
+    ],
+    "link_index": 50
   },
-  "updated": "2025-11-08T21:55:08.555103"
+  "updated": "2025-11-08T22:39:53.119375"
 }

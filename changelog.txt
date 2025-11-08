@@ -99,3 +99,21 @@ How to verify:
 Notes / Next:
 - If you'd like grouping by course section or course code instead of course name, I can update the generator to use `(Course Code, Course Name, Section)` as the grouping key.
 
+2025-11-08 (assistant) — Add parallel browser-tab runner and update .gitignore; extract season/year from listing
+What changed:
+- Added `scripts/parallel_browser_tabs.py`: an async Playwright runner that opens a single persistent Firefox profile, creates multiple tabs (workers), assigns page ranges across tabs, scrapes detail pages concurrently, writes per-worker CSV parts and merges them into a final CSV. The runner prefers extracting Season/Year from the listing anchor text (e.g. "AAS102-01 (Summer 2015)") and falls back to detail-page H1 when missing.
+- Updated `scripts/parallel_browser_tabs.py` to capture anchor text from listing pages and parse season/year from the anchor (preferred), improving the accuracy of term/year for each section.
+- Updated `.gitignore` to ignore Playwright persistent profile directories (`.pw_*`), `.playwright/`, and per-worker part CSVs (`*.part*.csv`). This prevents local Firefox profile data from being committed.
+Why:
+- Large scrapes (thousands of listing pages) are much faster when multiple browser tabs work in parallel and you only log in once. Extracting season/year from the listing ensures the term is taken from the authoritative index view (where it's shown) rather than relying on varying detail-page markup.
+Files added/edited:
+- Added: `scripts/parallel_browser_tabs.py`
+- Edited: `.gitignore`
+How to verify:
+- Run a small smoke test with a short page range and few tabs:
+	- python scripts/parallel_browser_tabs.py --start-page 1 --end-page 2 --tabs 2 --out tmp_classie.csv --profile .pw_test_profile
+	- Confirm per-worker part files (`tmp_classie.csv.part0.csv`, `tmp_classie.csv.part1.csv`) are created and merged into `tmp_classie.csv`.
+	- Open the merged CSV and confirm `Season` and `Year` columns are populated (extracted from listing anchor text).
+Notes / Next:
+- If you'd like persistent per-worker checkpoints or retries for failed pages, I can add per-worker checkpoint files and a retry/backoff policy next.
+

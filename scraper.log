@@ -263,3 +263,929 @@
 2025-11-08 16:55:08,343 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 50}
 2025-11-08 16:55:08,555 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 0}
 2025-11-08 16:55:09,158 - INFO - Browser scrape finished. Closing browser.
+2025-11-08 17:15:14,732 - INFO - No cookies file found at C:\Users\Apple\Documents\Github\SBUHackathon\cookies.txt
+2025-11-08 17:15:14,732 - INFO - GET https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1156/65497
+2025-11-08 17:15:14,733 - DEBUG - No table found for grade distribution.
+2025-11-08 17:15:14,735 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:15:14,735 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 17:15:14,735 - INFO - Scraped course: AAS102
+2025-11-08 17:16:34,157 - INFO - Opening browser to https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1 (login required)
+2025-11-08 17:16:50,232 - INFO - Skipping page 1 (per checkpoint)
+2025-11-08 17:16:50,232 - INFO - Browser fetching listing: https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=2
+2025-11-08 17:16:51,961 - INFO - Found 50 links on page 2 (browser)
+2025-11-08 17:16:51,961 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/01/LEC/1144/54425
+2025-11-08 17:16:53,325 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 3, 'B+': 2, 'B': 3, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 3, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 17:16:53,329 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.10', 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': '2.10', 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 17:16:53,331 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 17:16:53,333 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 1}
+2025-11-08 17:16:53,541 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/01/LEC/1218/95805
+2025-11-08 17:16:54,662 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 10, 'B+': 3, 'B': 2, 'B-': 4, 'C+': 2, 'C': 1, 'C-': 1, 'D+': 1, 'D': 0, 'F': 2}
+2025-11-08 17:16:54,669 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.30', 'std_dev': '0.79', 'responses': 0}, 'attendance': {'mean': '1.30', 'std_dev': '0.79', 'responses': 0}}
+2025-11-08 17:16:54,675 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:16:54,675 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 2}
+2025-11-08 17:16:54,885 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/30/LEC/1221/1446
+2025-11-08 17:16:56,201 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:16:56,208 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.75', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.75', 'responses': 0}}
+2025-11-08 17:16:56,216 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 17:16:56,217 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 3}
+2025-11-08 17:16:56,432 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/30/LEC/1241/1401
+2025-11-08 17:16:57,576 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 1, 'B+': 1, 'B': 1, 'B-': 1, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:16:57,582 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:16:57,585 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 17:16:57,586 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 4}
+2025-11-08 17:16:57,794 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/30/LEC/1246/65446
+2025-11-08 17:16:58,958 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:16:58,962 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:16:58,964 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:16:58,964 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 5}
+2025-11-08 17:16:59,172 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/01/LEC/1248/96365
+2025-11-08 17:17:00,438 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 1, 'D': 1, 'F': 0}
+2025-11-08 17:17:00,444 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:17:00,447 - DEBUG - Extracted 10 valuable comments and 6 improvement comments.
+2025-11-08 17:17:00,449 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 6}
+2025-11-08 17:17:00,650 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/30/LEC/1251/1324
+2025-11-08 17:17:01,900 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:01,905 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.43', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.43', 'responses': 0}}
+2025-11-08 17:17:01,908 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 17:17:01,909 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 7}
+2025-11-08 17:17:02,114 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/30/LEC/1256/65069
+2025-11-08 17:17:03,276 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:03,281 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '5.00', 'std_dev': '0.00', 'responses': 5}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:03,284 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:17:03,285 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 8}
+2025-11-08 17:17:03,486 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/211/30/LEC/1256/65916
+2025-11-08 17:17:04,773 - DEBUG - No table found for grade distribution.
+2025-11-08 17:17:04,774 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:04,775 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:17:04,776 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 9}
+2025-11-08 17:17:04,987 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1144/46071
+2025-11-08 17:17:06,346 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 10, 'B+': 4, 'B': 1, 'B-': 3, 'C+': 2, 'C': 1, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:06,349 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.46', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.46', 'responses': 0}}
+2025-11-08 17:17:06,352 - DEBUG - Extracted 6 valuable comments and 3 improvement comments.
+2025-11-08 17:17:06,352 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 10}
+2025-11-08 17:17:06,559 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/03/LEC/1146/64590
+2025-11-08 17:17:07,897 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 3, 'B+': 0, 'B': 3, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:07,901 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.17', 'std_dev': '1.07', 'responses': 1}, 'attendance': {'mean': '2.17', 'std_dev': '1.07', 'responses': 1}}
+2025-11-08 17:17:07,903 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 17:17:07,904 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 11}
+2025-11-08 17:17:08,107 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1154/45820
+2025-11-08 17:17:09,348 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 7, 'B+': 6, 'B': 1, 'B-': 1, 'C+': 3, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:17:09,351 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.88', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.88', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:17:09,354 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:17:09,355 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 12}
+2025-11-08 17:17:09,564 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1156/62476
+2025-11-08 17:17:10,793 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 5, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:10,796 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.57', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.57', 'responses': 0}}
+2025-11-08 17:17:10,799 - DEBUG - Extracted 7 valuable comments and 5 improvement comments.
+2025-11-08 17:17:10,800 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 13}
+2025-11-08 17:17:11,001 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1164/48427
+2025-11-08 17:17:12,231 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 6, 'B+': 3, 'B': 6, 'B-': 5, 'C+': 1, 'C': 3, 'C-': 2, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:17:12,234 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.77', 'std_dev': '1.24', 'responses': 1}, 'attendance': {'mean': '1.77', 'std_dev': '1.24', 'responses': 1}}
+2025-11-08 17:17:12,237 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 17:17:12,237 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:12,238 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 14}
+2025-11-08 17:17:12,441 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/02/LEC/1164/57155
+2025-11-08 17:17:13,830 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 9, 'B+': 4, 'B': 3, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:13,833 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.67', 'std_dev': '0.42', 'responses': 0}, 'attendance': {'mean': '1.67', 'std_dev': '0.42', 'responses': 0}}
+2025-11-08 17:17:13,835 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 17:17:13,835 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:13,835 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 15}
+2025-11-08 17:17:14,050 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/30/LEC/1176/65187
+2025-11-08 17:17:15,397 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:15,398 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:15,399 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:17:15,399 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:15,401 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 16}
+2025-11-08 17:17:15,615 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1184/54469
+2025-11-08 17:17:16,848 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 9, 'B+': 6, 'B': 5, 'B-': 1, 'C+': 3, 'C': 2, 'C-': 1, 'D+': 1, 'D': 1, 'F': 0}
+2025-11-08 17:17:16,850 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.73', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.73', 'responses': 0}}
+2025-11-08 17:17:16,852 - DEBUG - Extracted 6 valuable comments and 8 improvement comments.
+2025-11-08 17:17:16,852 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:16,853 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 17}
+2025-11-08 17:17:17,055 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1194/48848
+2025-11-08 17:17:18,238 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 7, 'B+': 2, 'B': 1, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:18,241 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.44', 'std_dev': '0.31', 'responses': 0}, 'attendance': {'mean': '1.44', 'std_dev': '0.31', 'responses': 0}}
+2025-11-08 17:17:18,243 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:17:18,243 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:18,244 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 18}
+2025-11-08 17:17:18,450 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/30/LEC/1206/65869
+2025-11-08 17:17:19,841 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 2, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:17:19,861 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:19,872 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:17:19,872 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:19,873 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 19}
+2025-11-08 17:17:20,081 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/31/LEC/1206/65870
+2025-11-08 17:17:21,397 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:21,418 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:21,426 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:17:21,426 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:21,427 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 20}
+2025-11-08 17:17:21,636 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1208/95784
+2025-11-08 17:17:22,962 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 2, 'B+': 4, 'B': 1, 'B-': 5, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 1, 'D': 0, 'F': 5}
+2025-11-08 17:17:22,982 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.63', 'std_dev': '1.41', 'responses': 1}, 'attendance': {'mean': '1.63', 'std_dev': '1.41', 'responses': 1}}
+2025-11-08 17:17:22,996 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 17:17:22,996 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:22,997 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 21}
+2025-11-08 17:17:23,204 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1224/55560
+2025-11-08 17:17:24,445 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 7, 'B+': 0, 'B': 3, 'B-': 1, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 1, 'D': 1, 'F': 2}
+2025-11-08 17:17:24,455 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '0.27', 'responses': 0}, 'attendance': {'mean': '1.38', 'std_dev': '0.27', 'responses': 0}}
+2025-11-08 17:17:24,463 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 17:17:24,464 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:24,464 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 22}
+2025-11-08 17:17:24,678 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/30/LEC/1226/65695
+2025-11-08 17:17:25,934 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:17:25,945 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:17:25,952 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:17:25,953 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:25,954 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 23}
+2025-11-08 17:17:26,158 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1234/53973
+2025-11-08 17:17:27,403 - DEBUG - Extracted grade distribution: {'A': 24, 'A-': 5, 'B+': 3, 'B': 3, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 2}
+2025-11-08 17:17:27,415 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.29', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.29', 'responses': 0}}
+2025-11-08 17:17:27,424 - DEBUG - Extracted 5 valuable comments and 3 improvement comments.
+2025-11-08 17:17:27,424 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:27,425 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 24}
+2025-11-08 17:17:27,630 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/30/LEC/1236/62564
+2025-11-08 17:17:28,879 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 3, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 17:17:28,890 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:17:28,899 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:17:28,899 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:28,900 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 25}
+2025-11-08 17:17:29,109 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1246/65490
+2025-11-08 17:17:30,344 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:30,350 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:30,352 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:17:30,353 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:30,354 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 26}
+2025-11-08 17:17:30,566 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/30/LEC/1246/64192
+2025-11-08 17:17:31,756 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 1, 'B+': 0, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:31,762 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:31,765 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:17:31,765 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:31,766 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 27}
+2025-11-08 17:17:31,966 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/01/LEC/1254/57081
+2025-11-08 17:17:33,425 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 8, 'B+': 2, 'B': 6, 'B-': 1, 'C+': 4, 'C': 3, 'C-': 0, 'D+': 2, 'D': 0, 'F': 4}
+2025-11-08 17:17:33,437 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.78', 'std_dev': '0.42', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:33,444 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 17:17:33,445 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:33,446 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 28}
+2025-11-08 17:17:33,658 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/212/30/LEC/1256/64001
+2025-11-08 17:17:35,007 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 1, 'D': 0, 'F': 0}
+2025-11-08 17:17:35,013 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:35,017 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:17:35,017 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:35,018 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 29}
+2025-11-08 17:17:35,224 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/214/01/LEC/1256/65890
+2025-11-08 17:17:36,571 - DEBUG - Extracted grade distribution: {'A': 0, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:36,586 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '5.00', 'std_dev': '0.00', 'responses': 5}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:17:36,596 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:17:36,596 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:36,597 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 30}
+2025-11-08 17:17:36,809 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/215/01/LEC/1144/48569
+2025-11-08 17:17:38,171 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 8, 'B+': 5, 'B': 1, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 17:17:38,178 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.27', 'std_dev': '0.34', 'responses': 0}, 'attendance': {'mean': '1.27', 'std_dev': '0.34', 'responses': 0}}
+2025-11-08 17:17:38,183 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:17:38,183 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:38,185 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 31}
+2025-11-08 17:17:38,397 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/215/01/LEC/1154/48080
+2025-11-08 17:17:39,656 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 8, 'B+': 7, 'B': 2, 'B-': 1, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:39,663 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.22', 'std_dev': '0.31', 'responses': 0}, 'attendance': {'mean': '1.22', 'std_dev': '0.31', 'responses': 0}}
+2025-11-08 17:17:39,668 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 17:17:39,670 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:39,671 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 32}
+2025-11-08 17:17:39,875 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/215/01/LEC/1168/94272
+2025-11-08 17:17:41,128 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 5, 'B+': 4, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:17:41,136 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.86', 'std_dev': '0.45', 'responses': 0}, 'attendance': {'mean': '1.86', 'std_dev': '0.45', 'responses': 0}}
+2025-11-08 17:17:41,140 - DEBUG - Extracted 5 valuable comments and 3 improvement comments.
+2025-11-08 17:17:41,142 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:41,143 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 33}
+2025-11-08 17:17:41,355 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/216/01/LEC/1164/54149
+2025-11-08 17:17:42,763 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 6, 'B+': 4, 'B': 5, 'B-': 8, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:17:42,770 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.08', 'std_dev': '0.92', 'responses': 0}, 'attendance': {'mean': '2.08', 'std_dev': '0.92', 'responses': 0}}
+2025-11-08 17:17:42,776 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 17:17:42,776 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:42,778 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 34}
+2025-11-08 17:17:42,987 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/216/01/LEC/1174/70141
+2025-11-08 17:17:44,200 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 2, 'B+': 8, 'B': 7, 'B-': 3, 'C+': 4, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:17:44,208 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.91', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.91', 'responses': 0}}
+2025-11-08 17:17:44,215 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 17:17:44,215 - ERROR - Failed to append row to CSV classie_evaluations.csv: [Errno 13] Permission denied: 'classie_evaluations.csv'
+2025-11-08 17:17:44,216 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 35}
+2025-11-08 17:22:30,037 - INFO - No cookies file found at C:\Users\Apple\Documents\Github\SBUHackathon\cookies.txt
+2025-11-08 17:22:30,038 - INFO - GET https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1156/65497
+2025-11-08 17:22:30,039 - DEBUG - No table found for grade distribution.
+2025-11-08 17:22:30,039 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:22:30,039 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 17:22:30,039 - INFO - Scraped course: AAS102
+2025-11-08 17:23:05,800 - INFO - Checking authentication...
+2025-11-08 17:23:06,802 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 17:23:10,005 - INFO - Checking authentication...
+2025-11-08 17:23:10,220 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 17:23:10,220 - WARNING - Authentication not available. Exiting.
+2025-11-08 17:23:24,543 - INFO - Opening browser to https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1 (login required)
+2025-11-08 17:24:04,880 - INFO - Opening browser to https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1 (login required)
+2025-11-08 17:24:21,579 - INFO - Skipping page 1 (per checkpoint)
+2025-11-08 17:24:21,579 - INFO - Browser scrape finished. Closing browser.
+2025-11-08 17:38:11,257 - INFO - Opening browser to https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1 (login required)
+2025-11-08 17:38:45,617 - INFO - Browser fetching listing: https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1
+2025-11-08 17:38:47,519 - INFO - Found 50 links on page 1 (browser)
+2025-11-08 17:38:47,520 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1156/65497
+2025-11-08 17:38:48,582 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 2, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:38:48,586 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '4.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:38:48,590 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:38:48,591 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/102/01/LEC/1156/65497', params='', query='', fragment=''), 'link_index': 1}
+2025-11-08 17:38:48,799 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1158/88222
+2025-11-08 17:38:49,901 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 8, 'B+': 4, 'B': 10, 'B-': 9, 'C+': 6, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 17:38:49,903 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.26', 'std_dev': '1.12', 'responses': 1}, 'attendance': {'mean': '1.26', 'std_dev': '1.12', 'responses': 1}}
+2025-11-08 17:38:49,906 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:38:49,907 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/102/01/LEC/1158/88222', params='', query='', fragment=''), 'link_index': 2}
+2025-11-08 17:38:50,107 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1168/87997
+2025-11-08 17:38:51,211 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 12, 'B+': 11, 'B': 7, 'B-': 5, 'C+': 5, 'C': 5, 'C-': 2, 'D+': 1, 'D': 0, 'F': 1}
+2025-11-08 17:38:51,217 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.17', 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': '1.17', 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 17:38:51,220 - DEBUG - Extracted 8 valuable comments and 9 improvement comments.
+2025-11-08 17:38:51,221 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/102/01/LEC/1168/87997', params='', query='', fragment=''), 'link_index': 3}
+2025-11-08 17:38:51,427 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1178/85271
+2025-11-08 17:38:52,484 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 9, 'B+': 9, 'B': 7, 'B-': 2, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 3, 'F': 0}
+2025-11-08 17:38:52,486 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.59', 'std_dev': '0.76', 'responses': 0}, 'attendance': {'mean': '1.59', 'std_dev': '0.76', 'responses': 0}}
+2025-11-08 17:38:52,489 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 17:38:52,489 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/102/01/LEC/1178/85271', params='', query='', fragment=''), 'link_index': 4}
+2025-11-08 17:38:52,703 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/30/LEC/1246/65558
+2025-11-08 17:38:53,796 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:38:53,802 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:38:53,806 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:38:53,807 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/102/30/LEC/1246/65558', params='', query='', fragment=''), 'link_index': 5}
+2025-11-08 17:38:54,010 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/30/LEC/1256/65162
+2025-11-08 17:38:55,084 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 4, 'B+': 5, 'B': 1, 'B-': 4, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:38:55,090 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '1.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:38:55,093 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:38:55,094 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/102/30/LEC/1256/65162', params='', query='', fragment=''), 'link_index': 6}
+2025-11-08 17:38:55,300 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1144/48101
+2025-11-08 17:38:56,426 - DEBUG - Extracted grade distribution: {'A': 34, 'A-': 8, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:38:56,430 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.50', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:38:56,432 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:38:56,433 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1144/48101', params='', query='', fragment=''), 'link_index': 7}
+2025-11-08 17:38:56,638 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1146/62429
+2025-11-08 17:38:57,774 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 3, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:38:57,779 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.98', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.98', 'responses': 0}}
+2025-11-08 17:38:57,784 - DEBUG - Extracted 6 valuable comments and 6 improvement comments.
+2025-11-08 17:38:57,785 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1146/62429', params='', query='', fragment=''), 'link_index': 8}
+2025-11-08 17:38:57,992 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1154/47693
+2025-11-08 17:38:59,073 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 7, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:38:59,077 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.21', 'std_dev': '0.67', 'responses': 0}, 'attendance': {'mean': '1.21', 'std_dev': '0.67', 'responses': 0}}
+2025-11-08 17:38:59,079 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:38:59,080 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1154/47693', params='', query='', fragment=''), 'link_index': 9}
+2025-11-08 17:38:59,292 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1158/90323
+2025-11-08 17:39:00,431 - DEBUG - Extracted grade distribution: {'A': 39, 'A-': 13, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:00,435 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.52', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.52', 'responses': 0}}
+2025-11-08 17:39:00,437 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:00,438 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1158/90323', params='', query='', fragment=''), 'link_index': 10}
+2025-11-08 17:39:00,647 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1164/50225
+2025-11-08 17:39:01,765 - DEBUG - Extracted grade distribution: {'A': 27, 'A-': 12, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:01,769 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.38', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:39:01,772 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:01,773 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1164/50225', params='', query='', fragment=''), 'link_index': 11}
+2025-11-08 17:39:01,982 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1166/65949
+2025-11-08 17:39:03,050 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:03,053 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.33', 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': '2.33', 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:39:03,055 - DEBUG - Extracted 3 valuable comments and 1 improvement comments.
+2025-11-08 17:39:03,055 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1166/65949', params='', query='', fragment=''), 'link_index': 12}
+2025-11-08 17:39:03,267 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1168/89983
+2025-11-08 17:39:04,359 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 11, 'B+': 9, 'B': 8, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:04,361 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.23', 'std_dev': '0.82', 'responses': 0}, 'attendance': {'mean': '1.23', 'std_dev': '0.82', 'responses': 0}}
+2025-11-08 17:39:04,363 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:04,365 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1168/89983', params='', query='', fragment=''), 'link_index': 13}
+2025-11-08 17:39:04,574 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1174/49940
+2025-11-08 17:39:05,664 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 12, 'B+': 8, 'B': 5, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:39:05,669 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.33', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:39:05,672 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:05,673 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1174/49940', params='', query='', fragment=''), 'link_index': 14}
+2025-11-08 17:39:05,883 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1178/87160
+2025-11-08 17:39:06,960 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 17, 'B+': 7, 'B': 3, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:06,963 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.90', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.90', 'responses': 0}}
+2025-11-08 17:39:06,965 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:06,966 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1178/87160', params='', query='', fragment=''), 'link_index': 15}
+2025-11-08 17:39:07,174 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1184/47025
+2025-11-08 17:39:08,249 - DEBUG - Extracted grade distribution: {'A': 29, 'A-': 9, 'B+': 3, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:39:08,252 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.24', 'std_dev': '0.89', 'responses': 0}, 'attendance': {'mean': '1.24', 'std_dev': '0.89', 'responses': 0}}
+2025-11-08 17:39:08,256 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:08,257 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1184/47025', params='', query='', fragment=''), 'link_index': 16}
+2025-11-08 17:39:08,465 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1188/86751
+2025-11-08 17:39:09,542 - DEBUG - Extracted grade distribution: {'A': 28, 'A-': 5, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:39:09,545 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.24', 'std_dev': '1.06', 'responses': 1}, 'attendance': {'mean': '1.24', 'std_dev': '1.06', 'responses': 1}}
+2025-11-08 17:39:09,548 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:09,549 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1188/86751', params='', query='', fragment=''), 'link_index': 17}
+2025-11-08 17:39:09,759 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1194/46564
+2025-11-08 17:39:10,847 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 16, 'B+': 9, 'B': 5, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:39:10,850 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.95', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.95', 'responses': 0}}
+2025-11-08 17:39:10,853 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:10,854 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1194/46564', params='', query='', fragment=''), 'link_index': 18}
+2025-11-08 17:39:11,063 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1198/85943
+2025-11-08 17:39:12,179 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 10, 'B+': 13, 'B': 3, 'B-': 0, 'C+': 1, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:12,182 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.52', 'std_dev': '1.36', 'responses': 1}, 'attendance': {'mean': '1.52', 'std_dev': '1.36', 'responses': 1}}
+2025-11-08 17:39:12,186 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:12,187 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1198/85943', params='', query='', fragment=''), 'link_index': 19}
+2025-11-08 17:39:12,395 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1204/45826
+2025-11-08 17:39:13,516 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 11, 'B+': 6, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 17:39:13,523 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.25', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:39:13,529 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:39:13,530 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1204/45826', params='', query='', fragment=''), 'link_index': 20}
+2025-11-08 17:39:13,738 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1208/85836
+2025-11-08 17:39:14,861 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 4, 'B+': 6, 'B': 2, 'B-': 1, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:14,872 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.14', 'std_dev': '0.82', 'responses': 0}, 'attendance': {'mean': '1.14', 'std_dev': '0.82', 'responses': 0}}
+2025-11-08 17:39:14,879 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 17:39:14,880 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1208/85836', params='', query='', fragment=''), 'link_index': 21}
+2025-11-08 17:39:15,089 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1214/45785
+2025-11-08 17:39:16,231 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 14, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:39:16,238 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.40', 'std_dev': '0.91', 'responses': 0}, 'attendance': {'mean': '1.40', 'std_dev': '0.91', 'responses': 0}}
+2025-11-08 17:39:16,244 - DEBUG - Extracted 3 valuable comments and 7 improvement comments.
+2025-11-08 17:39:16,245 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1214/45785', params='', query='', fragment=''), 'link_index': 22}
+2025-11-08 17:39:16,449 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1218/86351
+2025-11-08 17:39:17,565 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 6, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 2, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:39:17,572 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.74', 'std_dev': '1.22', 'responses': 1}, 'attendance': {'mean': '1.74', 'std_dev': '1.22', 'responses': 1}}
+2025-11-08 17:39:17,578 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:17,579 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1218/86351', params='', query='', fragment=''), 'link_index': 23}
+2025-11-08 17:39:17,784 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1224/45778
+2025-11-08 17:39:18,872 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 10, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:18,876 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.43', 'std_dev': '1.28', 'responses': 1}, 'attendance': {'mean': '1.43', 'std_dev': '1.28', 'responses': 1}}
+2025-11-08 17:39:18,880 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 17:39:18,880 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1224/45778', params='', query='', fragment=''), 'link_index': 24}
+2025-11-08 17:39:19,081 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1228/85970
+2025-11-08 17:39:20,321 - DEBUG - Extracted grade distribution: {'A': 33, 'A-': 15, 'B+': 3, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:20,325 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.26', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.26', 'responses': 1}}
+2025-11-08 17:39:20,329 - DEBUG - Extracted 6 valuable comments and 8 improvement comments.
+2025-11-08 17:39:20,331 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1228/85970', params='', query='', fragment=''), 'link_index': 25}
+2025-11-08 17:39:20,535 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1234/45663
+2025-11-08 17:39:21,624 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 7, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:21,629 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.24', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.24', 'responses': 1}}
+2025-11-08 17:39:21,633 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:21,635 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1234/45663', params='', query='', fragment=''), 'link_index': 26}
+2025-11-08 17:39:21,849 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1238/85668
+2025-11-08 17:39:22,942 - DEBUG - Extracted grade distribution: {'A': 30, 'A-': 19, 'B+': 8, 'B': 1, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:39:22,950 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.79', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.79', 'responses': 0}}
+2025-11-08 17:39:22,954 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:22,955 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1238/85668', params='', query='', fragment=''), 'link_index': 27}
+2025-11-08 17:39:23,164 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1244/45412
+2025-11-08 17:39:24,257 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 7, 'B+': 4, 'B': 11, 'B-': 2, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:24,264 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.41', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.41', 'responses': 1}}
+2025-11-08 17:39:24,267 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:24,269 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1244/45412', params='', query='', fragment=''), 'link_index': 28}
+2025-11-08 17:39:24,470 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1248/86377
+2025-11-08 17:39:25,546 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 9, 'B+': 11, 'B': 3, 'B-': 3, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:25,553 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.49', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.49', 'responses': 1}}
+2025-11-08 17:39:25,557 - DEBUG - Extracted 8 valuable comments and 10 improvement comments.
+2025-11-08 17:39:25,558 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1248/86377', params='', query='', fragment=''), 'link_index': 29}
+2025-11-08 17:39:25,771 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1254/45877
+2025-11-08 17:39:26,883 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 7, 'B+': 4, 'B': 6, 'B-': 3, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 17:39:26,890 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.63', 'std_dev': '1.53', 'responses': 2}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:39:26,893 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:26,895 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/01/LEC/1254/45877', params='', query='', fragment=''), 'link_index': 30}
+2025-11-08 17:39:27,100 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/30/LEC/1256/65886
+2025-11-08 17:39:28,168 - DEBUG - No table found for grade distribution.
+2025-11-08 17:39:28,171 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:39:28,173 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:39:28,174 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/110/30/LEC/1256/65886', params='', query='', fragment=''), 'link_index': 31}
+2025-11-08 17:39:28,375 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1154/53097
+2025-11-08 17:39:29,451 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 8, 'B+': 0, 'B': 4, 'B-': 5, 'C+': 2, 'C': 2, 'C-': 3, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:39:29,456 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.62', 'std_dev': '0.78', 'responses': 0}, 'attendance': {'mean': '1.62', 'std_dev': '0.78', 'responses': 0}}
+2025-11-08 17:39:29,458 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:29,458 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/118/01/LEC/1154/53097', params='', query='', fragment=''), 'link_index': 32}
+2025-11-08 17:39:29,672 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1158/91505
+2025-11-08 17:39:30,755 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 9, 'B+': 7, 'B': 3, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 17:39:30,759 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.73', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.73', 'responses': 0}}
+2025-11-08 17:39:30,761 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:30,762 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/118/01/LEC/1158/91505', params='', query='', fragment=''), 'link_index': 33}
+2025-11-08 17:39:30,977 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1164/51587
+2025-11-08 17:39:32,068 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 4, 'B+': 5, 'B': 4, 'B-': 4, 'C+': 5, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 5}
+2025-11-08 17:39:32,073 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.65', 'std_dev': '0.77', 'responses': 0}, 'attendance': {'mean': '1.65', 'std_dev': '0.77', 'responses': 0}}
+2025-11-08 17:39:32,075 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 17:39:32,076 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/118/01/LEC/1164/51587', params='', query='', fragment=''), 'link_index': 34}
+2025-11-08 17:39:32,284 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1168/90932
+2025-11-08 17:39:33,359 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 4, 'B+': 9, 'B': 2, 'B-': 9, 'C+': 1, 'C': 3, 'C-': 1, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:39:33,362 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.43', 'std_dev': '0.57', 'responses': 0}, 'attendance': {'mean': '1.43', 'std_dev': '0.57', 'responses': 0}}
+2025-11-08 17:39:33,366 - DEBUG - Extracted 9 valuable comments and 7 improvement comments.
+2025-11-08 17:39:33,366 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/118/01/LEC/1168/90932', params='', query='', fragment=''), 'link_index': 35}
+2025-11-08 17:39:33,574 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1178/88041
+2025-11-08 17:39:34,652 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 12, 'B+': 5, 'B': 2, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:34,654 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.65', 'std_dev': '1.23', 'responses': 1}, 'attendance': {'mean': '1.65', 'std_dev': '1.23', 'responses': 1}}
+2025-11-08 17:39:34,658 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 17:39:34,659 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/118/01/LEC/1178/88041', params='', query='', fragment=''), 'link_index': 36}
+2025-11-08 17:39:34,866 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1184/48157
+2025-11-08 17:39:35,943 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 9, 'B+': 4, 'B': 3, 'B-': 1, 'C+': 1, 'C': 2, 'C-': 1, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:39:35,947 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.39', 'std_dev': '0.68', 'responses': 0}, 'attendance': {'mean': '1.39', 'std_dev': '0.68', 'responses': 0}}
+2025-11-08 17:39:35,949 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:35,951 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/118/01/LEC/1184/48157', params='', query='', fragment=''), 'link_index': 37}
+2025-11-08 17:39:36,157 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1158/82877
+2025-11-08 17:39:37,246 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 7, 'B+': 9, 'B': 4, 'B-': 5, 'C+': 5, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 17:39:37,249 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.36', 'std_dev': '1.35', 'responses': 1}, 'attendance': {'mean': '1.36', 'std_dev': '1.35', 'responses': 1}}
+2025-11-08 17:39:37,252 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:37,253 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1158/82877', params='', query='', fragment=''), 'link_index': 38}
+2025-11-08 17:39:37,459 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1174/56073
+2025-11-08 17:39:38,540 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 9, 'B+': 20, 'B': 14, 'B-': 7, 'C+': 2, 'C': 3, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:38,543 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.47', 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': '1.47', 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 17:39:38,546 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:38,547 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1174/56073', params='', query='', fragment=''), 'link_index': 39}
+2025-11-08 17:39:38,757 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1178/94615
+2025-11-08 17:39:39,896 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 11, 'B+': 6, 'B': 3, 'B-': 1, 'C+': 0, 'C': 4, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:39,900 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.19', 'std_dev': '1.08', 'responses': 1}, 'attendance': {'mean': '1.19', 'std_dev': '1.08', 'responses': 1}}
+2025-11-08 17:39:39,903 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:39,904 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1178/94615', params='', query='', fragment=''), 'link_index': 40}
+2025-11-08 17:39:40,114 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1188/89014
+2025-11-08 17:39:41,255 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 13, 'B+': 25, 'B': 15, 'B-': 0, 'C+': 6, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:41,257 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.54', 'std_dev': '1.27', 'responses': 1}, 'attendance': {'mean': '1.54', 'std_dev': '1.27', 'responses': 1}}
+2025-11-08 17:39:41,260 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:41,261 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1188/89014', params='', query='', fragment=''), 'link_index': 41}
+2025-11-08 17:39:41,467 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1198/87821
+2025-11-08 17:39:42,571 - DEBUG - Extracted grade distribution: {'A': 26, 'A-': 13, 'B+': 18, 'B': 13, 'B-': 6, 'C+': 0, 'C': 4, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:39:42,575 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.30', 'std_dev': '1.07', 'responses': 1}, 'attendance': {'mean': '1.30', 'std_dev': '1.07', 'responses': 1}}
+2025-11-08 17:39:42,577 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:42,578 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1198/87821', params='', query='', fragment=''), 'link_index': 42}
+2025-11-08 17:39:42,786 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1208/87587
+2025-11-08 17:39:43,933 - DEBUG - Extracted grade distribution: {'A': 24, 'A-': 9, 'B+': 13, 'B': 22, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:43,947 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.46', 'std_dev': '0.56', 'responses': 0}, 'attendance': {'mean': '1.46', 'std_dev': '0.56', 'responses': 0}}
+2025-11-08 17:39:43,955 - DEBUG - Extracted 10 valuable comments and 7 improvement comments.
+2025-11-08 17:39:43,956 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1208/87587', params='', query='', fragment=''), 'link_index': 43}
+2025-11-08 17:39:44,167 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1218/88017
+2025-11-08 17:39:45,284 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 16, 'B+': 6, 'B': 11, 'B-': 3, 'C+': 5, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:45,292 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': '1.38', 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 17:39:45,298 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:39:45,299 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1218/88017', params='', query='', fragment=''), 'link_index': 44}
+2025-11-08 17:39:45,500 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1228/87539
+2025-11-08 17:39:46,591 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 4, 'B+': 4, 'B': 5, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:46,598 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 17:39:46,600 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:39:46,601 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1228/87539', params='', query='', fragment=''), 'link_index': 45}
+2025-11-08 17:39:46,816 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1244/56790
+2025-11-08 17:39:47,889 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 8, 'B+': 4, 'B': 5, 'B-': 3, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:47,894 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.71', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.71', 'responses': 0}}
+2025-11-08 17:39:47,897 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 17:39:47,899 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1244/56790', params='', query='', fragment=''), 'link_index': 46}
+2025-11-08 17:39:48,100 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1248/96396
+2025-11-08 17:39:49,184 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 6, 'B+': 9, 'B': 7, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:49,191 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.29', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.29', 'responses': 1}}
+2025-11-08 17:39:49,194 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 17:39:49,195 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/201/01/LEC/1248/96396', params='', query='', fragment=''), 'link_index': 47}
+2025-11-08 17:39:49,406 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/209/01/LEC/1144/46603
+2025-11-08 17:39:50,497 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:50,500 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.60', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.60', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:39:50,502 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 17:39:50,503 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/209/01/LEC/1144/46603', params='', query='', fragment=''), 'link_index': 48}
+2025-11-08 17:39:50,711 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/209/01/LEC/1154/46310
+2025-11-08 17:39:51,821 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 7, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:51,824 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.42', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.42', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:39:51,829 - DEBUG - Extracted 8 valuable comments and 7 improvement comments.
+2025-11-08 17:39:51,830 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/209/01/LEC/1154/46310', params='', query='', fragment=''), 'link_index': 49}
+2025-11-08 17:39:52,035 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/209/01/LEC/1168/94271
+2025-11-08 17:39:53,113 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 8, 'B+': 1, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:39:53,116 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.24', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.24', 'responses': 0}}
+2025-11-08 17:39:53,118 - DEBUG - Extracted 10 valuable comments and 8 improvement comments.
+2025-11-08 17:39:53,119 - INFO - Wrote checkpoint to scrape_progress.json: {'page': ParseResult(scheme='https', netloc='classie-evals.stonybrook.edu', path='/Section/details/AAS/209/01/LEC/1168/94271', params='', query='', fragment=''), 'link_index': 50}
+2025-11-08 17:39:53,591 - ERROR - Fatal error: can only concatenate tuple (not "int") to tuple
+2025-11-08 17:46:49,669 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 3, 'B+': 2, 'B': 3, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 3, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 17:46:49,672 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.10', 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': '2.10', 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 17:46:49,675 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 17:46:49,760 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 2, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:49,763 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '4.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:46:49,765 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:46:50,631 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 10, 'B+': 3, 'B': 2, 'B-': 4, 'C+': 2, 'C': 1, 'C-': 1, 'D+': 1, 'D': 0, 'F': 2}
+2025-11-08 17:46:50,638 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.30', 'std_dev': '0.79', 'responses': 0}, 'attendance': {'mean': '1.30', 'std_dev': '0.79', 'responses': 0}}
+2025-11-08 17:46:50,643 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:46:50,660 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 8, 'B+': 4, 'B': 10, 'B-': 9, 'C+': 6, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 17:46:50,663 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.26', 'std_dev': '1.12', 'responses': 1}, 'attendance': {'mean': '1.26', 'std_dev': '1.12', 'responses': 1}}
+2025-11-08 17:46:50,667 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:46:51,679 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 12, 'B+': 11, 'B': 7, 'B-': 5, 'C+': 5, 'C': 5, 'C-': 2, 'D+': 1, 'D': 0, 'F': 1}
+2025-11-08 17:46:51,683 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.17', 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': '1.17', 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 17:46:51,685 - DEBUG - Extracted 8 valuable comments and 9 improvement comments.
+2025-11-08 17:46:51,825 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:51,832 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.75', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.75', 'responses': 0}}
+2025-11-08 17:46:51,838 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 17:46:52,884 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 9, 'B+': 9, 'B': 7, 'B-': 2, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 3, 'F': 0}
+2025-11-08 17:46:52,887 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.59', 'std_dev': '0.76', 'responses': 0}, 'attendance': {'mean': '1.59', 'std_dev': '0.76', 'responses': 0}}
+2025-11-08 17:46:52,889 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 17:46:53,105 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 1, 'B+': 1, 'B': 1, 'B-': 1, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:53,110 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:46:53,113 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 17:46:54,025 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:46:54,029 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:46:54,033 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:46:54,045 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:46:54,048 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:46:54,049 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:46:54,969 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 4, 'B+': 5, 'B': 1, 'B-': 4, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:46:54,974 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '1.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:46:54,977 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:46:54,991 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 1, 'D': 1, 'F': 0}
+2025-11-08 17:46:54,996 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:46:54,999 - DEBUG - Extracted 10 valuable comments and 6 improvement comments.
+2025-11-08 17:46:55,921 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:55,925 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.43', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.43', 'responses': 0}}
+2025-11-08 17:46:55,928 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 17:46:56,021 - DEBUG - Extracted grade distribution: {'A': 34, 'A-': 8, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:56,026 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.50', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:46:56,028 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:46:56,845 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:56,850 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '5.00', 'std_dev': '0.00', 'responses': 5}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:46:56,852 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:46:56,935 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 3, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:56,939 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.98', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.98', 'responses': 0}}
+2025-11-08 17:46:56,943 - DEBUG - Extracted 6 valuable comments and 6 improvement comments.
+2025-11-08 17:46:57,752 - DEBUG - No table found for grade distribution.
+2025-11-08 17:46:57,754 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:46:57,755 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:46:57,888 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 7, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:57,891 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.21', 'std_dev': '0.67', 'responses': 0}, 'attendance': {'mean': '1.21', 'std_dev': '0.67', 'responses': 0}}
+2025-11-08 17:46:57,894 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:46:58,830 - DEBUG - Extracted grade distribution: {'A': 39, 'A-': 13, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:58,834 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.52', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.52', 'responses': 0}}
+2025-11-08 17:46:58,838 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:46:58,850 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 10, 'B+': 4, 'B': 1, 'B-': 3, 'C+': 2, 'C': 1, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:58,853 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.46', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.46', 'responses': 0}}
+2025-11-08 17:46:58,855 - DEBUG - Extracted 6 valuable comments and 3 improvement comments.
+2025-11-08 17:46:59,797 - DEBUG - Extracted grade distribution: {'A': 27, 'A-': 12, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:59,799 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.38', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:46:59,802 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:46:59,905 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 3, 'B+': 0, 'B': 3, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:46:59,908 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.17', 'std_dev': '1.07', 'responses': 1}, 'attendance': {'mean': '2.17', 'std_dev': '1.07', 'responses': 1}}
+2025-11-08 17:46:59,909 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 17:47:00,793 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:00,796 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.33', 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': '2.33', 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:47:00,798 - DEBUG - Extracted 3 valuable comments and 1 improvement comments.
+2025-11-08 17:47:00,874 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 7, 'B+': 6, 'B': 1, 'B-': 1, 'C+': 3, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:00,880 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.88', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.88', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:47:00,882 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:01,735 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 11, 'B+': 9, 'B': 8, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:01,741 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.23', 'std_dev': '0.82', 'responses': 0}, 'attendance': {'mean': '1.23', 'std_dev': '0.82', 'responses': 0}}
+2025-11-08 17:47:01,744 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:01,809 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 5, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:01,812 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.57', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.57', 'responses': 0}}
+2025-11-08 17:47:01,816 - DEBUG - Extracted 7 valuable comments and 5 improvement comments.
+2025-11-08 17:47:02,667 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 12, 'B+': 8, 'B': 5, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:02,672 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.33', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:47:02,674 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:02,732 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 6, 'B+': 3, 'B': 6, 'B-': 5, 'C+': 1, 'C': 3, 'C-': 2, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:02,735 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.77', 'std_dev': '1.24', 'responses': 1}, 'attendance': {'mean': '1.77', 'std_dev': '1.24', 'responses': 1}}
+2025-11-08 17:47:02,738 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 17:47:03,646 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 17, 'B+': 7, 'B': 3, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:03,650 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.90', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.90', 'responses': 0}}
+2025-11-08 17:47:03,651 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:03,898 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 9, 'B+': 4, 'B': 3, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:03,901 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.67', 'std_dev': '0.42', 'responses': 0}, 'attendance': {'mean': '1.67', 'std_dev': '0.42', 'responses': 0}}
+2025-11-08 17:47:03,903 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 17:47:04,596 - DEBUG - Extracted grade distribution: {'A': 29, 'A-': 9, 'B+': 3, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:04,600 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.24', 'std_dev': '0.89', 'responses': 0}, 'attendance': {'mean': '1.24', 'std_dev': '0.89', 'responses': 0}}
+2025-11-08 17:47:04,602 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:05,041 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:05,043 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:05,044 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:05,563 - DEBUG - Extracted grade distribution: {'A': 28, 'A-': 5, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:05,566 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.24', 'std_dev': '1.06', 'responses': 1}, 'attendance': {'mean': '1.24', 'std_dev': '1.06', 'responses': 1}}
+2025-11-08 17:47:05,569 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:06,020 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 9, 'B+': 6, 'B': 5, 'B-': 1, 'C+': 3, 'C': 2, 'C-': 1, 'D+': 1, 'D': 1, 'F': 0}
+2025-11-08 17:47:06,023 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.73', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.73', 'responses': 0}}
+2025-11-08 17:47:06,025 - DEBUG - Extracted 6 valuable comments and 8 improvement comments.
+2025-11-08 17:47:06,614 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 16, 'B+': 9, 'B': 5, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:06,619 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.95', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.95', 'responses': 0}}
+2025-11-08 17:47:06,623 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:07,001 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 7, 'B+': 2, 'B': 1, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:07,003 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.44', 'std_dev': '0.31', 'responses': 0}, 'attendance': {'mean': '1.44', 'std_dev': '0.31', 'responses': 0}}
+2025-11-08 17:47:07,005 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:07,545 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 10, 'B+': 13, 'B': 3, 'B-': 0, 'C+': 1, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:07,547 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.52', 'std_dev': '1.36', 'responses': 1}, 'attendance': {'mean': '1.52', 'std_dev': '1.36', 'responses': 1}}
+2025-11-08 17:47:07,550 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:07,902 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 2, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:07,910 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:07,914 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:08,465 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 11, 'B+': 6, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 17:47:08,470 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.25', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:08,474 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:09,115 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:09,123 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:09,127 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:09,474 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 4, 'B+': 6, 'B': 2, 'B-': 1, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:09,485 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.14', 'std_dev': '0.82', 'responses': 0}, 'attendance': {'mean': '1.14', 'std_dev': '0.82', 'responses': 0}}
+2025-11-08 17:47:09,491 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 17:47:10,436 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 2, 'B+': 4, 'B': 1, 'B-': 5, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 1, 'D': 0, 'F': 5}
+2025-11-08 17:47:10,444 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.63', 'std_dev': '1.41', 'responses': 1}, 'attendance': {'mean': '1.63', 'std_dev': '1.41', 'responses': 1}}
+2025-11-08 17:47:10,451 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 17:47:10,529 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 14, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:10,536 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.40', 'std_dev': '0.91', 'responses': 0}, 'attendance': {'mean': '1.40', 'std_dev': '0.91', 'responses': 0}}
+2025-11-08 17:47:10,541 - DEBUG - Extracted 3 valuable comments and 7 improvement comments.
+2025-11-08 17:47:11,550 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 7, 'B+': 0, 'B': 3, 'B-': 1, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 1, 'D': 1, 'F': 2}
+2025-11-08 17:47:11,553 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '0.27', 'responses': 0}, 'attendance': {'mean': '1.38', 'std_dev': '0.27', 'responses': 0}}
+2025-11-08 17:47:11,558 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 17:47:11,578 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 6, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 2, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:11,585 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.74', 'std_dev': '1.22', 'responses': 1}, 'attendance': {'mean': '1.74', 'std_dev': '1.22', 'responses': 1}}
+2025-11-08 17:47:11,591 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:12,897 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:47:12,902 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:47:12,905 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:12,918 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 10, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:12,923 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.43', 'std_dev': '1.28', 'responses': 1}, 'attendance': {'mean': '1.43', 'std_dev': '1.28', 'responses': 1}}
+2025-11-08 17:47:12,926 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 17:47:13,850 - DEBUG - Extracted grade distribution: {'A': 24, 'A-': 5, 'B+': 3, 'B': 3, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 2}
+2025-11-08 17:47:13,854 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.29', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.29', 'responses': 0}}
+2025-11-08 17:47:13,858 - DEBUG - Extracted 5 valuable comments and 3 improvement comments.
+2025-11-08 17:47:14,003 - DEBUG - Extracted grade distribution: {'A': 33, 'A-': 15, 'B+': 3, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:14,007 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.26', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.26', 'responses': 1}}
+2025-11-08 17:47:14,011 - DEBUG - Extracted 6 valuable comments and 8 improvement comments.
+2025-11-08 17:47:14,949 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 3, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 17:47:14,954 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:47:14,957 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:47:15,079 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 7, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:15,084 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.24', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.24', 'responses': 1}}
+2025-11-08 17:47:15,087 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:15,955 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:15,957 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:15,959 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:47:16,108 - DEBUG - Extracted grade distribution: {'A': 30, 'A-': 19, 'B+': 8, 'B': 1, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:16,113 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.79', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.79', 'responses': 0}}
+2025-11-08 17:47:16,116 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:16,876 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 1, 'B+': 0, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:16,878 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:16,879 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:47:17,157 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 7, 'B+': 4, 'B': 11, 'B-': 2, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:17,163 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.41', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.41', 'responses': 1}}
+2025-11-08 17:47:17,167 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:17,790 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 8, 'B+': 2, 'B': 6, 'B-': 1, 'C+': 4, 'C': 3, 'C-': 0, 'D+': 2, 'D': 0, 'F': 4}
+2025-11-08 17:47:17,795 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.78', 'std_dev': '0.42', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:17,797 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 17:47:18,067 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 9, 'B+': 11, 'B': 3, 'B-': 3, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:18,071 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.49', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.49', 'responses': 1}}
+2025-11-08 17:47:18,075 - DEBUG - Extracted 8 valuable comments and 10 improvement comments.
+2025-11-08 17:47:18,719 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 1, 'D': 0, 'F': 0}
+2025-11-08 17:47:18,721 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:18,722 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:47:18,988 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 7, 'B+': 4, 'B': 6, 'B-': 3, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 17:47:18,993 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.63', 'std_dev': '1.53', 'responses': 2}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:18,997 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:19,741 - DEBUG - Extracted grade distribution: {'A': 0, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:19,747 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '5.00', 'std_dev': '0.00', 'responses': 5}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:19,750 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:20,035 - DEBUG - No table found for grade distribution.
+2025-11-08 17:47:20,036 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:20,037 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:47:20,838 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 8, 'B+': 5, 'B': 1, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 17:47:20,841 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.27', 'std_dev': '0.34', 'responses': 0}, 'attendance': {'mean': '1.27', 'std_dev': '0.34', 'responses': 0}}
+2025-11-08 17:47:20,842 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:21,227 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 8, 'B+': 0, 'B': 4, 'B-': 5, 'C+': 2, 'C': 2, 'C-': 3, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:47:21,230 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.62', 'std_dev': '0.78', 'responses': 0}, 'attendance': {'mean': '1.62', 'std_dev': '0.78', 'responses': 0}}
+2025-11-08 17:47:21,231 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:21,741 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 8, 'B+': 7, 'B': 2, 'B-': 1, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:21,744 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.22', 'std_dev': '0.31', 'responses': 0}, 'attendance': {'mean': '1.22', 'std_dev': '0.31', 'responses': 0}}
+2025-11-08 17:47:21,746 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 17:47:22,159 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 9, 'B+': 7, 'B': 3, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 17:47:22,162 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.73', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.73', 'responses': 0}}
+2025-11-08 17:47:22,165 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:22,641 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 5, 'B+': 4, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:47:22,644 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.86', 'std_dev': '0.45', 'responses': 0}, 'attendance': {'mean': '1.86', 'std_dev': '0.45', 'responses': 0}}
+2025-11-08 17:47:22,646 - DEBUG - Extracted 5 valuable comments and 3 improvement comments.
+2025-11-08 17:47:23,127 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 4, 'B+': 5, 'B': 4, 'B-': 4, 'C+': 5, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 5}
+2025-11-08 17:47:23,130 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.65', 'std_dev': '0.77', 'responses': 0}, 'attendance': {'mean': '1.65', 'std_dev': '0.77', 'responses': 0}}
+2025-11-08 17:47:23,132 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 17:47:23,649 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 6, 'B+': 4, 'B': 5, 'B-': 8, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:23,652 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.08', 'std_dev': '0.92', 'responses': 0}, 'attendance': {'mean': '2.08', 'std_dev': '0.92', 'responses': 0}}
+2025-11-08 17:47:23,654 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 17:47:24,083 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 4, 'B+': 9, 'B': 2, 'B-': 9, 'C+': 1, 'C': 3, 'C-': 1, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:47:24,086 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.43', 'std_dev': '0.57', 'responses': 0}, 'attendance': {'mean': '1.43', 'std_dev': '0.57', 'responses': 0}}
+2025-11-08 17:47:24,089 - DEBUG - Extracted 9 valuable comments and 7 improvement comments.
+2025-11-08 17:47:24,569 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 2, 'B+': 8, 'B': 7, 'B-': 3, 'C+': 4, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:24,571 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.91', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.91', 'responses': 0}}
+2025-11-08 17:47:24,575 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 17:47:24,990 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 12, 'B+': 5, 'B': 2, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:24,993 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.65', 'std_dev': '1.23', 'responses': 1}, 'attendance': {'mean': '1.65', 'std_dev': '1.23', 'responses': 1}}
+2025-11-08 17:47:24,994 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 17:47:25,472 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 7, 'B+': 5, 'B': 3, 'B-': 4, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:25,475 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.55', 'std_dev': '0.77', 'responses': 0}, 'attendance': {'mean': '1.55', 'std_dev': '0.77', 'responses': 0}}
+2025-11-08 17:47:25,477 - DEBUG - Extracted 3 valuable comments and 5 improvement comments.
+2025-11-08 17:47:25,934 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 9, 'B+': 4, 'B': 3, 'B-': 1, 'C+': 1, 'C': 2, 'C-': 1, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:25,937 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.39', 'std_dev': '0.68', 'responses': 0}, 'attendance': {'mean': '1.39', 'std_dev': '0.68', 'responses': 0}}
+2025-11-08 17:47:25,938 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:26,385 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 3, 'B+': 3, 'B': 2, 'B-': 1, 'C+': 4, 'C': 3, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:26,388 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.25', 'std_dev': '1.30', 'responses': 1}, 'attendance': {'mean': '1.25', 'std_dev': '1.30', 'responses': 1}}
+2025-11-08 17:47:26,391 - DEBUG - Extracted 3 valuable comments and 5 improvement comments.
+2025-11-08 17:47:27,027 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 7, 'B+': 9, 'B': 4, 'B-': 5, 'C+': 5, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 17:47:27,030 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.36', 'std_dev': '1.35', 'responses': 1}, 'attendance': {'mean': '1.36', 'std_dev': '1.35', 'responses': 1}}
+2025-11-08 17:47:27,032 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:27,299 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 3, 'B+': 5, 'B': 5, 'B-': 2, 'C+': 8, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:27,303 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.71', 'std_dev': '0.91', 'responses': 0}, 'attendance': {'mean': '1.71', 'std_dev': '0.91', 'responses': 0}}
+2025-11-08 17:47:27,305 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 17:47:28,010 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 9, 'B+': 20, 'B': 14, 'B-': 7, 'C+': 2, 'C': 3, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:28,014 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.47', 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': '1.47', 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 17:47:28,016 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:28,217 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 6, 'B+': 0, 'B': 10, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:47:28,225 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:28,228 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:47:28,943 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 11, 'B+': 6, 'B': 3, 'B-': 1, 'C+': 0, 'C': 4, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:28,948 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.19', 'std_dev': '1.08', 'responses': 1}, 'attendance': {'mean': '1.19', 'std_dev': '1.08', 'responses': 1}}
+2025-11-08 17:47:28,952 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:29,165 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 2, 'B+': 5, 'B': 5, 'B-': 7, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 17:47:29,172 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '1.09', 'responses': 1}, 'attendance': {'mean': '2.50', 'std_dev': '1.09', 'responses': 1}}
+2025-11-08 17:47:29,177 - DEBUG - Extracted 2 valuable comments and 0 improvement comments.
+2025-11-08 17:47:29,866 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 13, 'B+': 25, 'B': 15, 'B-': 0, 'C+': 6, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:29,868 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.54', 'std_dev': '1.27', 'responses': 1}, 'attendance': {'mean': '1.54', 'std_dev': '1.27', 'responses': 1}}
+2025-11-08 17:47:29,872 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:30,123 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 6, 'B+': 5, 'B': 0, 'B-': 1, 'C+': 1, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:30,130 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.36', 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': '1.36', 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 17:47:30,135 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 17:47:30,792 - DEBUG - Extracted grade distribution: {'A': 26, 'A-': 13, 'B+': 18, 'B': 13, 'B-': 6, 'C+': 0, 'C': 4, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:47:30,795 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.30', 'std_dev': '1.07', 'responses': 1}, 'attendance': {'mean': '1.30', 'std_dev': '1.07', 'responses': 1}}
+2025-11-08 17:47:30,796 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:31,022 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 3, 'B+': 7, 'B': 2, 'B-': 2, 'C+': 2, 'C': 6, 'C-': 0, 'D+': 3, 'D': 2, 'F': 1}
+2025-11-08 17:47:31,028 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.49', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.49', 'responses': 1}}
+2025-11-08 17:47:31,032 - DEBUG - Extracted 3 valuable comments and 4 improvement comments.
+2025-11-08 17:47:31,715 - DEBUG - Extracted grade distribution: {'A': 24, 'A-': 9, 'B+': 13, 'B': 22, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:31,728 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.46', 'std_dev': '0.56', 'responses': 0}, 'attendance': {'mean': '1.46', 'std_dev': '0.56', 'responses': 0}}
+2025-11-08 17:47:31,736 - DEBUG - Extracted 10 valuable comments and 7 improvement comments.
+2025-11-08 17:47:31,923 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 4, 'B+': 5, 'B': 6, 'B-': 1, 'C+': 2, 'C': 7, 'C-': 1, 'D+': 0, 'D': 3, 'F': 2}
+2025-11-08 17:47:31,927 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.15', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.15', 'responses': 1}}
+2025-11-08 17:47:31,931 - DEBUG - Extracted 7 valuable comments and 8 improvement comments.
+2025-11-08 17:47:32,677 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 16, 'B+': 6, 'B': 11, 'B-': 3, 'C+': 5, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:32,684 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': '1.38', 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 17:47:32,688 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:32,866 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 4, 'B+': 8, 'B': 8, 'B-': 6, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:32,870 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.93', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.93', 'responses': 0}}
+2025-11-08 17:47:32,874 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 17:47:33,717 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 4, 'B+': 4, 'B': 5, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:33,722 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 17:47:33,725 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:47:33,812 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 2, 'B+': 3, 'B': 2, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:33,817 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.92', 'std_dev': '1.19', 'responses': 3}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:47:33,820 - DEBUG - Extracted 8 valuable comments and 10 improvement comments.
+2025-11-08 17:47:34,681 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 8, 'B+': 4, 'B': 5, 'B-': 3, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:34,688 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.71', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.71', 'responses': 0}}
+2025-11-08 17:47:34,691 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 17:47:34,882 - DEBUG - Extracted grade distribution: {'A': 22, 'A-': 9, 'B+': 4, 'B': 6, 'B-': 2, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:34,885 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.53', 'std_dev': '0.85', 'responses': 0}, 'attendance': {'mean': '1.53', 'std_dev': '0.85', 'responses': 0}}
+2025-11-08 17:47:34,888 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:35,723 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 6, 'B+': 9, 'B': 7, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:35,731 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.29', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.29', 'responses': 1}}
+2025-11-08 17:47:35,734 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 17:47:35,833 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 8, 'B+': 7, 'B': 5, 'B-': 1, 'C+': 2, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:47:35,838 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.87', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.87', 'responses': 0}}
+2025-11-08 17:47:35,842 - DEBUG - Extracted 7 valuable comments and 8 improvement comments.
+2025-11-08 17:47:36,779 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 10, 'B+': 7, 'B': 7, 'B-': 4, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:36,782 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.62', 'std_dev': '0.95', 'responses': 0}, 'attendance': {'mean': '1.62', 'std_dev': '0.95', 'responses': 0}}
+2025-11-08 17:47:36,785 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:47:36,836 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:36,839 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.60', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.60', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:47:36,841 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 17:47:37,716 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 7, 'B+': 9, 'B': 4, 'B-': 3, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:37,720 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.69', 'std_dev': '0.99', 'responses': 0}, 'attendance': {'mean': '1.69', 'std_dev': '0.99', 'responses': 0}}
+2025-11-08 17:47:37,724 - DEBUG - Extracted 10 valuable comments and 7 improvement comments.
+2025-11-08 17:47:37,753 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 7, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:37,757 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.42', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.42', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:47:37,760 - DEBUG - Extracted 8 valuable comments and 7 improvement comments.
+2025-11-08 17:47:38,694 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 8, 'B+': 1, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:47:38,696 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.24', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.24', 'responses': 0}}
+2025-11-08 17:47:38,698 - DEBUG - Extracted 10 valuable comments and 8 improvement comments.
+2025-11-08 17:47:38,711 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 2, 'B+': 4, 'B': 5, 'B-': 6, 'C+': 4, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:47:38,713 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.60', 'std_dev': '0.83', 'responses': 0}, 'attendance': {'mean': '1.60', 'std_dev': '0.83', 'responses': 0}}
+2025-11-08 17:47:38,716 - DEBUG - Extracted 8 valuable comments and 9 improvement comments.
+2025-11-08 17:54:50,301 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 2, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:54:50,305 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '4.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:54:50,306 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:54:51,206 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 8, 'B+': 4, 'B': 10, 'B-': 9, 'C+': 6, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 17:54:51,211 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.26', 'std_dev': '1.12', 'responses': 1}, 'attendance': {'mean': '1.26', 'std_dev': '1.12', 'responses': 1}}
+2025-11-08 17:54:51,215 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:54:52,112 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 12, 'B+': 11, 'B': 7, 'B-': 5, 'C+': 5, 'C': 5, 'C-': 2, 'D+': 1, 'D': 0, 'F': 1}
+2025-11-08 17:54:52,114 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.17', 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': '1.17', 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 17:54:52,116 - DEBUG - Extracted 8 valuable comments and 9 improvement comments.
+2025-11-08 17:54:53,020 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 9, 'B+': 9, 'B': 7, 'B-': 2, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 3, 'F': 0}
+2025-11-08 17:54:53,023 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.59', 'std_dev': '0.76', 'responses': 0}, 'attendance': {'mean': '1.59', 'std_dev': '0.76', 'responses': 0}}
+2025-11-08 17:54:53,024 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 17:54:53,921 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:54:53,925 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:54:53,929 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:54:54,810 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 4, 'B+': 5, 'B': 1, 'B-': 4, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:54:54,816 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '1.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:54:54,818 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:54:55,782 - DEBUG - Extracted grade distribution: {'A': 34, 'A-': 8, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:54:55,785 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.50', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:54:55,788 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:54:56,675 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 3, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:54:56,678 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.98', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.98', 'responses': 0}}
+2025-11-08 17:54:56,680 - DEBUG - Extracted 6 valuable comments and 6 improvement comments.
+2025-11-08 17:54:57,606 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 7, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:54:57,609 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.21', 'std_dev': '0.67', 'responses': 0}, 'attendance': {'mean': '1.21', 'std_dev': '0.67', 'responses': 0}}
+2025-11-08 17:54:57,611 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:54:58,513 - DEBUG - Extracted grade distribution: {'A': 39, 'A-': 13, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:54:58,517 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.52', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.52', 'responses': 0}}
+2025-11-08 17:54:58,518 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:54:59,424 - DEBUG - Extracted grade distribution: {'A': 27, 'A-': 12, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:54:59,427 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.38', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:54:59,429 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:00,325 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:00,328 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.33', 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': '2.33', 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 17:55:00,330 - DEBUG - Extracted 3 valuable comments and 1 improvement comments.
+2025-11-08 17:55:01,318 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 11, 'B+': 9, 'B': 8, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:01,322 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.23', 'std_dev': '0.82', 'responses': 0}, 'attendance': {'mean': '1.23', 'std_dev': '0.82', 'responses': 0}}
+2025-11-08 17:55:01,324 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:02,237 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 12, 'B+': 8, 'B': 5, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:55:02,241 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '1.02', 'responses': 1}, 'attendance': {'mean': '1.33', 'std_dev': '1.02', 'responses': 1}}
+2025-11-08 17:55:02,244 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:03,140 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 17, 'B+': 7, 'B': 3, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:03,143 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.90', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.90', 'responses': 0}}
+2025-11-08 17:55:03,145 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:04,039 - DEBUG - Extracted grade distribution: {'A': 29, 'A-': 9, 'B+': 3, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:55:04,043 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.24', 'std_dev': '0.89', 'responses': 0}, 'attendance': {'mean': '1.24', 'std_dev': '0.89', 'responses': 0}}
+2025-11-08 17:55:04,044 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:04,951 - DEBUG - Extracted grade distribution: {'A': 28, 'A-': 5, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:55:04,954 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.24', 'std_dev': '1.06', 'responses': 1}, 'attendance': {'mean': '1.24', 'std_dev': '1.06', 'responses': 1}}
+2025-11-08 17:55:04,957 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:05,866 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 16, 'B+': 9, 'B': 5, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:55:05,869 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.95', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.95', 'responses': 0}}
+2025-11-08 17:55:05,871 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:06,904 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 10, 'B+': 13, 'B': 3, 'B-': 0, 'C+': 1, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:06,910 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.52', 'std_dev': '1.36', 'responses': 1}, 'attendance': {'mean': '1.52', 'std_dev': '1.36', 'responses': 1}}
+2025-11-08 17:55:06,914 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:07,843 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 11, 'B+': 6, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 17:55:07,849 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.25', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:55:07,854 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 17:55:08,830 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 4, 'B+': 6, 'B': 2, 'B-': 1, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:08,838 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.14', 'std_dev': '0.82', 'responses': 0}, 'attendance': {'mean': '1.14', 'std_dev': '0.82', 'responses': 0}}
+2025-11-08 17:55:08,844 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 17:55:09,761 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 14, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:55:09,770 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.40', 'std_dev': '0.91', 'responses': 0}, 'attendance': {'mean': '1.40', 'std_dev': '0.91', 'responses': 0}}
+2025-11-08 17:55:09,775 - DEBUG - Extracted 3 valuable comments and 7 improvement comments.
+2025-11-08 17:55:10,698 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 6, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 2, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:55:10,705 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.74', 'std_dev': '1.22', 'responses': 1}, 'attendance': {'mean': '1.74', 'std_dev': '1.22', 'responses': 1}}
+2025-11-08 17:55:10,711 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:11,678 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 10, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:11,683 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.43', 'std_dev': '1.28', 'responses': 1}, 'attendance': {'mean': '1.43', 'std_dev': '1.28', 'responses': 1}}
+2025-11-08 17:55:11,688 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 17:55:12,593 - DEBUG - Extracted grade distribution: {'A': 33, 'A-': 15, 'B+': 3, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:12,598 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.26', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.26', 'responses': 1}}
+2025-11-08 17:55:12,601 - DEBUG - Extracted 6 valuable comments and 8 improvement comments.
+2025-11-08 17:55:13,516 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 7, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:13,521 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.24', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.24', 'responses': 1}}
+2025-11-08 17:55:13,524 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:14,445 - DEBUG - Extracted grade distribution: {'A': 30, 'A-': 19, 'B+': 8, 'B': 1, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 17:55:14,451 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.79', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.79', 'responses': 0}}
+2025-11-08 17:55:14,454 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:15,365 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 7, 'B+': 4, 'B': 11, 'B-': 2, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:15,373 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.41', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.41', 'responses': 1}}
+2025-11-08 17:55:15,378 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:16,284 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 9, 'B+': 11, 'B': 3, 'B-': 3, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:16,288 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.49', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.49', 'responses': 1}}
+2025-11-08 17:55:16,292 - DEBUG - Extracted 8 valuable comments and 10 improvement comments.
+2025-11-08 17:55:17,225 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 7, 'B+': 4, 'B': 6, 'B-': 3, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 17:55:17,231 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.63', 'std_dev': '1.53', 'responses': 2}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:55:17,234 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:18,115 - DEBUG - No table found for grade distribution.
+2025-11-08 17:55:18,116 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 17:55:18,118 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 17:55:19,024 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 8, 'B+': 0, 'B': 4, 'B-': 5, 'C+': 2, 'C': 2, 'C-': 3, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:55:19,027 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.62', 'std_dev': '0.78', 'responses': 0}, 'attendance': {'mean': '1.62', 'std_dev': '0.78', 'responses': 0}}
+2025-11-08 17:55:19,028 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:20,009 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 9, 'B+': 7, 'B': 3, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 17:55:20,013 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.45', 'std_dev': '0.73', 'responses': 0}, 'attendance': {'mean': '1.45', 'std_dev': '0.73', 'responses': 0}}
+2025-11-08 17:55:20,015 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:20,969 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 4, 'B+': 5, 'B': 4, 'B-': 4, 'C+': 5, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 5}
+2025-11-08 17:55:20,972 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.65', 'std_dev': '0.77', 'responses': 0}, 'attendance': {'mean': '1.65', 'std_dev': '0.77', 'responses': 0}}
+2025-11-08 17:55:20,975 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 17:55:21,858 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 4, 'B+': 9, 'B': 2, 'B-': 9, 'C+': 1, 'C': 3, 'C-': 1, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:55:21,861 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.43', 'std_dev': '0.57', 'responses': 0}, 'attendance': {'mean': '1.43', 'std_dev': '0.57', 'responses': 0}}
+2025-11-08 17:55:21,864 - DEBUG - Extracted 9 valuable comments and 7 improvement comments.
+2025-11-08 17:55:22,754 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 12, 'B+': 5, 'B': 2, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:22,757 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.65', 'std_dev': '1.23', 'responses': 1}, 'attendance': {'mean': '1.65', 'std_dev': '1.23', 'responses': 1}}
+2025-11-08 17:55:22,760 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 17:55:23,660 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 9, 'B+': 4, 'B': 3, 'B-': 1, 'C+': 1, 'C': 2, 'C-': 1, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 17:55:23,663 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.39', 'std_dev': '0.68', 'responses': 0}, 'attendance': {'mean': '1.39', 'std_dev': '0.68', 'responses': 0}}
+2025-11-08 17:55:23,666 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:24,614 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 7, 'B+': 9, 'B': 4, 'B-': 5, 'C+': 5, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 17:55:24,617 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.36', 'std_dev': '1.35', 'responses': 1}, 'attendance': {'mean': '1.36', 'std_dev': '1.35', 'responses': 1}}
+2025-11-08 17:55:24,619 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:25,517 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 9, 'B+': 20, 'B': 14, 'B-': 7, 'C+': 2, 'C': 3, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:25,520 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.47', 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': '1.47', 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 17:55:25,522 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:26,439 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 11, 'B+': 6, 'B': 3, 'B-': 1, 'C+': 0, 'C': 4, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:26,442 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.19', 'std_dev': '1.08', 'responses': 1}, 'attendance': {'mean': '1.19', 'std_dev': '1.08', 'responses': 1}}
+2025-11-08 17:55:26,444 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:27,386 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 13, 'B+': 25, 'B': 15, 'B-': 0, 'C+': 6, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:27,389 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.54', 'std_dev': '1.27', 'responses': 1}, 'attendance': {'mean': '1.54', 'std_dev': '1.27', 'responses': 1}}
+2025-11-08 17:55:27,392 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:28,301 - DEBUG - Extracted grade distribution: {'A': 26, 'A-': 13, 'B+': 18, 'B': 13, 'B-': 6, 'C+': 0, 'C': 4, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 17:55:28,303 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.30', 'std_dev': '1.07', 'responses': 1}, 'attendance': {'mean': '1.30', 'std_dev': '1.07', 'responses': 1}}
+2025-11-08 17:55:28,306 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:29,229 - DEBUG - Extracted grade distribution: {'A': 24, 'A-': 9, 'B+': 13, 'B': 22, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:29,236 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.46', 'std_dev': '0.56', 'responses': 0}, 'attendance': {'mean': '1.46', 'std_dev': '0.56', 'responses': 0}}
+2025-11-08 17:55:29,242 - DEBUG - Extracted 10 valuable comments and 7 improvement comments.
+2025-11-08 17:55:30,171 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 16, 'B+': 6, 'B': 11, 'B-': 3, 'C+': 5, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:30,182 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': '1.38', 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 17:55:30,188 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 17:55:31,086 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 4, 'B+': 4, 'B': 5, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:31,090 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 17:55:31,092 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 17:55:31,997 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 8, 'B+': 4, 'B': 5, 'B-': 3, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:32,003 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.71', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.71', 'responses': 0}}
+2025-11-08 17:55:32,006 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 17:55:32,931 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 6, 'B+': 9, 'B': 7, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:32,936 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.29', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.29', 'responses': 1}}
+2025-11-08 17:55:32,939 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 17:55:33,823 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:33,826 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.60', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.60', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:55:33,828 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 17:55:34,720 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 7, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:34,724 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.42', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.42', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 17:55:34,725 - DEBUG - Extracted 8 valuable comments and 7 improvement comments.
+2025-11-08 17:55:35,624 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 8, 'B+': 1, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 17:55:35,627 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.31', 'std_dev': '0.24', 'responses': 0}, 'attendance': {'mean': '1.31', 'std_dev': '0.24', 'responses': 0}}
+2025-11-08 17:55:35,629 - DEBUG - Extracted 10 valuable comments and 8 improvement comments.

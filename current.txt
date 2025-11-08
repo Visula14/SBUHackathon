@@ -82,3 +82,9 @@ Next intended work
 - Add optional CLI flags for non-interactive runs (`--pages`, `--format`, `--cookies`)
 - Add unit tests for parsing using the sample HTML files
 - Optionally integrate Chroma/embeddings and OpenAI LLM for better slide content
+
+Parallel runner
+- scripts/parallel_browser_tabs.py — Playwright-based parallel tab runner to speed up large scrapes.
+  - Usage example:
+    - python scripts/parallel_browser_tabs.py --start-page 1 --end-page 2286 --tabs 20 --out classie_evaluations.csv --profile .pw_parallel
+  - Notes: opens one persistent Firefox profile (log in once), spawns N tabs that each process assigned listing pages concurrently, writes per-worker CSV parts and merges them into the final CSV. Season/year is captured from the listing anchor text when available.
