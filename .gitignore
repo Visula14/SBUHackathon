@@ -23,8 +23,7 @@ cookies.txt
 # Outputs
 *.pptx
 *.pdf
-classie_evaluations.csv
-classie_evaluations.json
+
 
 # Playwright persistent profiles (local browser state)
 .pw_*
@@ -33,7 +32,7 @@ classie_evaluations.json
 /.pw_firefox_profile
 
 # parallel runner part files
-*.part*.csv
+
 
 # OS junk
 .DS_Store
