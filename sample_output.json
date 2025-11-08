@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1156/65497",
+    "course_code": "AAS102-01 Summer 2015 LEC",
+    "course_name": "EASTERN RELIGIONS",
+    "total_students": 8,
+    "grades": {
+      "A": 3,
+      "A-": 1,
+      "B+": 2,
+      "B": 1,
+      "C": 1
+    },
+    "evaluations": {
+      "overall_grade": { "mean": "B", "std_dev": "1.12", "responses": 8 },
+      "study_hours": { "mean": "4.2", "std_dev": "2.1", "responses": 8 },
+      "attendance": { "mean": "4.8", "std_dev": "0.5", "responses": 8 }
+    },
+    "valuable_comments": [
+      "Professor was very passionate about the subject.",
+      "Readings and in-class discussions helped understanding.",
+      "Guest lectures were insightful."
+    ],
+    "improvement_comments": [
+      "More organized lecture notes would help.",
+      "Provide clearer deadlines for assignments."
+    ],
+    "num_valuable_comments": 3,
+    "num_improvement_comments": 2
+  },
+  {
+    "url": "https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1190/99881",
+    "course_code": "AAS110-01 Spring 2014 LEC",
+    "course_name": "APPRECIATING INDIAN MUSIC",
+    "total_students": 53,
+    "grades": { "A": 30, "A-": 8, "B+": 5, "B": 6, "C": 1 },
+    "evaluations": {
+      "overall_grade": { "mean": "A-", "std_dev": "0.8", "responses": 53 },
+      "study_hours": { "mean": "5.0", "std_dev": "1.5", "responses": 53 },
+      "attendance": { "mean": "4.0", "std_dev": "0.9", "responses": 53 }
+    },
+    "valuable_comments": ["Excellent recordings and live demos", "Passionate instructor"],
+    "improvement_comments": ["Need transcripts for audio materials"],
+    "num_valuable_comments": 2,
+    "num_improvement_comments": 1
+  }
+]

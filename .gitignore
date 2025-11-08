@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/*.log
+.history/
+
+# Local indexes / cache
+.rag_index/
+chroma/
+
+# Secrets
+.env
+cookies.txt
+
+# Outputs
+*.pptx
+*.pdf
+classie_evaluations.csv
+classie_evaluations.json
+
+# OS junk
+.DS_Store
+Thumbs.db

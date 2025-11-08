@@ -1,0 +1,42 @@
+Project: SBUHackathon
+Purpose: Provide two project scaffolds in the repository:
+- rag2ppt: Minimal MVP to convert repo content into themed PowerPoint decks.
+- classie_scraper: Scraper scaffold to collect course evaluation grades, metrics, and student comments from Classie (requires authentication).
+
+Stack
+- Python 3.7+ (3.10 tested here)
+- Libraries: requests, beautifulsoup4, lxml, python-pptx (optional), GitPython (optional)
+
+Runtime / Config
+- Env vars: OPENAI_API_KEY (optional for rag2ppt LLM features)
+- Cookie file: `cookies.txt` (Netscape cookie format) — ignored by git; use `cookies.txt.template` as a guide
+
+Commands / Quick run
+- rag2ppt MVP
+  - python rag2ppt_mvp.py ingest --repo /path/to/repo --reset
+  - python rag2ppt_mvp.py generate --prompt "Title" --style professional --repo /path/to/repo --out deck.pptx
+- Classie scraper
+  - python classie_scraper.py
+  - Follow interactive prompts (pages, output format). Place `cookies.txt` in project root to reuse a logged-in browser session.
+
+Directory (top-level)
+- rag2ppt_mvp.py — MVP CLI for repo->pptx
+- classie_scraper.py — Classie evaluations scraper
+- themes.json — slide theme tokens (rag2ppt)
+- requirements.txt — pinned dependencies for each project (combined)
+- README.md — project-level README and quick start
+- sample_listing.html, sample_detail.html — sample HTML for parser testing
+- sample_output.csv, sample_output.json — example outputs
+- cookies.txt.template — instructions for exporting browser cookies
+- .gitignore — ignores for cookies, venv, outputs
+- SETUP_GUIDE.txt, TROUBLESHOOTING.md — docs
+
+Known limitations
+- The Classie scraper requires an authenticated NetID session; this project does not provide or store credentials.
+- Parsers are heuristic and may break if the site markup changes. Add new selectors as needed.
+- The rag2ppt MVP is intentionally minimal and does not implement embeddings or LLM integrations out-of-the-box.
+
+Next intended work
+- Add optional CLI flags for non-interactive runs (`--pages`, `--format`, `--cookies`)
+- Add unit tests for parsing using the sample HTML files
+- Optionally integrate Chroma/embeddings and OpenAI LLM for better slide content

@@ -1,0 +1,49 @@
+---
+applyTo: '**'
+---
+
+Project snapshot (initial seed):
+- Repo: SBUHackathon
+- Purpose: RAG -> PPTX (generate themed PowerPoint decks) and Classie Evaluation scraper scaffolds
+- Stack: Python 3.7+, requests, BeautifulSoup, python-pptx (optional), GitPython (optional)
+- Files: CLI scripts, samples, docs, templates
+
+Change log (append-only)
+
+2025-11-08 (assistant) — Initialize rag2ppt MVP skeleton
+What changed:
+- Added `rag2ppt_mvp.py` CLI MVP for repo->pptx generation
+- Added `themes.json`, `.env.example`, `.gitignore`, `.vscode/`, `.devcontainer/`
+- Added `changelog.txt` and `current.txt` (project snapshot)
+Why:
+- Bootstrap project for generating themed PowerPoint decks from repo contents.
+Files added/edited:
+- rag2ppt_mvp.py, themes.json, requirements.txt, .env.example, .gitignore, .vscode/, .devcontainer/, changelog.txt, current.txt
+How to verify:
+- See files present at repo root and run the MVP per README instructions.
+
+2025-11-08 (assistant) — Add Classie scraper project scaffold
+What changed:
+- Added `classie_scraper.py` (main scraper), `requirements.txt`, README.md, sample HTML files, sample outputs, setup & troubleshooting docs
+- Added `sample_listing.html`, `sample_detail.html`, `sample_output.csv`, `sample_output.json`, `console_output.txt`, `SETUP_GUIDE.txt`, `TROUBLESHOOTING.md`
+Why:
+- Provide a ready-to-run scraper scaffold and documentation for scraping Classie evaluations (requires authentication).
+Files added/edited:
+- classie_scraper.py, requirements.txt, README.md, sample_listing.html, sample_detail.html, sample_output.csv, sample_output.json, console_output.txt, SETUP_GUIDE.txt, TROUBLESHOOTING.md
+How to verify:
+- Activate a Python venv, install `pip install -r requirements.txt`, and run `python classie_scraper.py` (see README).
+
+2025-11-08 (assistant) — Add cookies template and update .gitignore
+What changed:
+- Added `.gitignore` (now ignores `cookies.txt` and outputs)
+- Added `cookies.txt.template` to document how to export browser cookies in Netscape format
+Why:
+- Prevent accidental commit of session cookies and guide contributors how to provide cookies safely.
+Files added/edited:
+- .gitignore, cookies.txt.template
+How to verify:
+- `cookies.txt` will be ignored by git; `cookies.txt.template` is visible with instructions.
+
+---
+
+Assistant note: This file is append-only. Whenever I modify the repository (create, edit, or remove files) I will append a new dated entry here describing the change, why, files changed, and how to verify. If you want entries in a different format (more/less detail), tell me and I will adapt future entries accordingly.
