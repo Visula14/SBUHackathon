@@ -27034,3 +27034,492 @@
 2025-11-08 18:23:25,204 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 4, 'B+': 5, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
 2025-11-08 18:23:25,210 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.67', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.67', 'responses': 0}}
 2025-11-08 18:23:25,213 - DEBUG - Extracted 8 valuable comments and 7 improvement comments.
+2025-11-08 18:23:26,432 - DEBUG - Extracted grade distribution: {'A': 3, 'B': 2, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,437 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.60', 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': '1.60', 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 18:23:26,439 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:26,458 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,465 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:26,469 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:26,483 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 18:23:26,488 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.43', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.43', 'responses': 0}}
+2025-11-08 18:23:26,491 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:26,512 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 5, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,517 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:26,521 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 18:23:26,525 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:26,525 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:26,526 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:26,551 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,559 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:26,566 - DEBUG - Extracted 4 valuable comments and 2 improvement comments.
+2025-11-08 18:23:26,589 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 0, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:26,601 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.75', 'std_dev': '0.43', 'responses': 0}, 'attendance': {'mean': '2.75', 'std_dev': '0.43', 'responses': 0}}
+2025-11-08 18:23:26,607 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:26,625 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 7, 'B+': 5, 'B': 0, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,631 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:26,638 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:26,656 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 1, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,662 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:26,666 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 18:23:26,698 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 2, 'B+': 5, 'B': 3, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,702 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.94', 'std_dev': '0.42', 'responses': 0}, 'attendance': {'mean': '2.94', 'std_dev': '0.42', 'responses': 0}}
+2025-11-08 18:23:26,704 - DEBUG - Extracted 10 valuable comments and 7 improvement comments.
+2025-11-08 18:23:26,713 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 2, 'B+': 4, 'B': 2, 'B-': 2, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,716 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.30', 'std_dev': '0.54', 'responses': 0}, 'attendance': {'mean': '2.30', 'std_dev': '0.54', 'responses': 0}}
+2025-11-08 18:23:26,719 - DEBUG - Extracted 3 valuable comments and 4 improvement comments.
+2025-11-08 18:23:26,731 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 2, 'B+': 2, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:26,734 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.48', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.48', 'responses': 1}}
+2025-11-08 18:23:26,738 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:26,742 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:26,744 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:26,745 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:26,750 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:26,751 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:26,752 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:27,409 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:27,410 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:27,412 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:27,422 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 3, 'B+': 3, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:27,424 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.43', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.43', 'responses': 0}}
+2025-11-08 18:23:27,427 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:27,434 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 8, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:27,436 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.80', 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': '1.80', 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:27,438 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 18:23:27,450 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:27,454 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:27,457 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:27,473 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:27,479 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:27,483 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:27,949 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 1, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 3, 'C': 1, 'C-': 0, 'D+': 0, 'D': 2, 'F': 1}
+2025-11-08 18:23:27,954 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 18:23:27,958 - DEBUG - Extracted 8 valuable comments and 7 improvement comments.
+2025-11-08 18:23:27,997 - DEBUG - Extracted grade distribution: {'A': 7, 'B': 4, 'C': 1, 'D': 0, 'F': 0}
+2025-11-08 18:23:28,000 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.65', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.65', 'responses': 0}}
+2025-11-08 18:23:28,002 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 18:23:28,868 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 3, 'C': 1, 'D': 1, 'F': 0}
+2025-11-08 18:23:28,875 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.94', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.94', 'responses': 0}}
+2025-11-08 18:23:28,882 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 18:23:28,955 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:28,966 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:28,972 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:29,006 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 2, 'B+': 1, 'B': 2, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:29,010 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.12', 'std_dev': '0.32', 'responses': 0}, 'attendance': {'mean': '2.12', 'std_dev': '0.32', 'responses': 0}}
+2025-11-08 18:23:29,012 - DEBUG - Extracted 9 valuable comments and 6 improvement comments.
+2025-11-08 18:23:29,153 - DEBUG - Extracted grade distribution: {'A': 3, 'B': 6, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:29,157 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:29,161 - DEBUG - Extracted 7 valuable comments and 6 improvement comments.
+2025-11-08 18:23:29,323 - DEBUG - Extracted grade distribution: {'A': 0, 'A-': 2, 'B+': 1, 'B': 3, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:29,328 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.00', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.00', 'responses': 1}}
+2025-11-08 18:23:29,331 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:29,337 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 0, 'B+': 0, 'B': 3, 'B-': 1, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:29,339 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:29,341 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:29,363 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 7, 'B+': 2, 'B': 3, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 18:23:29,373 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.22', 'std_dev': '0.31', 'responses': 0}, 'attendance': {'mean': '2.22', 'std_dev': '0.31', 'responses': 0}}
+2025-11-08 18:23:29,381 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 18:23:29,386 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:29,389 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:29,391 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:29,783 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:29,784 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:29,785 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:29,797 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 0, 'C': 4, 'D': 1, 'F': 0}
+2025-11-08 18:23:29,801 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:29,804 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 18:23:29,820 - DEBUG - Extracted grade distribution: {'A': 0, 'A-': 3, 'B+': 0, 'B': 3, 'B-': 0, 'C+': 3, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:29,824 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 18:23:29,828 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 18:23:29,840 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 3, 'B+': 7, 'B': 4, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:29,846 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:29,851 - DEBUG - Extracted 3 valuable comments and 2 improvement comments.
+2025-11-08 18:23:29,892 - DEBUG - Extracted grade distribution: {'A': 6, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:29,899 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.83', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.83', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:29,905 - DEBUG - Extracted 2 valuable comments and 0 improvement comments.
+2025-11-08 18:23:30,172 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 1, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:30,175 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.40', 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': '1.40', 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:30,179 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 18:23:30,196 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:30,199 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:30,201 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:30,215 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 7, 'B+': 0, 'B': 1, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:30,218 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.78', 'std_dev': '0.42', 'responses': 0}, 'attendance': {'mean': '1.78', 'std_dev': '0.42', 'responses': 0}}
+2025-11-08 18:23:30,220 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 18:23:30,362 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:30,364 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:30,365 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:30,539 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 3, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:30,543 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:30,547 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:30,612 - DEBUG - Extracted grade distribution: {'A': 17, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:30,615 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.78', 'std_dev': '0.23', 'responses': 0}, 'attendance': {'mean': '1.78', 'std_dev': '0.23', 'responses': 0}}
+2025-11-08 18:23:30,616 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 18:23:30,631 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 5, 'B+': 1, 'B': 1, 'B-': 2, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 1, 'D': 0, 'F': 2}
+2025-11-08 18:23:30,635 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.30', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.30', 'responses': 0}}
+2025-11-08 18:23:30,639 - DEBUG - Extracted 8 valuable comments and 6 improvement comments.
+2025-11-08 18:23:31,160 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 2, 'B': 7, 'B-': 3, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:31,168 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '0.60', 'responses': 0}, 'attendance': {'mean': '2.50', 'std_dev': '0.60', 'responses': 0}}
+2025-11-08 18:23:31,175 - DEBUG - Extracted 3 valuable comments and 5 improvement comments.
+2025-11-08 18:23:31,206 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 2, 'C': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:31,215 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '1.50', 'responses': 1}, 'attendance': {'mean': '2.50', 'std_dev': '1.50', 'responses': 1}}
+2025-11-08 18:23:31,220 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:31,516 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:31,520 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.31', 'std_dev': '0.53', 'responses': 0}, 'attendance': {'mean': '2.31', 'std_dev': '0.53', 'responses': 0}}
+2025-11-08 18:23:31,525 - DEBUG - Extracted 9 valuable comments and 7 improvement comments.
+2025-11-08 18:23:31,594 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 3, 'B+': 0, 'B': 3, 'B-': 1, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:31,599 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:31,602 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:31,618 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 1, 'C': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:31,622 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.00', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.00', 'responses': 1}}
+2025-11-08 18:23:31,624 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:31,640 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:31,644 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:31,646 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:31,669 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 2, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:31,677 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:31,684 - DEBUG - Extracted 2 valuable comments and 0 improvement comments.
+2025-11-08 18:23:31,749 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 6, 'B+': 1, 'B': 4, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:31,754 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:31,758 - DEBUG - Extracted 1 valuable comments and 3 improvement comments.
+2025-11-08 18:23:31,999 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 2, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:32,004 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.69', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.69', 'responses': 0}}
+2025-11-08 18:23:32,006 - DEBUG - Extracted 4 valuable comments and 5 improvement comments.
+2025-11-08 18:23:32,213 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:32,214 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:32,216 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:32,246 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,251 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:32,254 - DEBUG - Extracted 6 valuable comments and 3 improvement comments.
+2025-11-08 18:23:32,316 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,321 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.33', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.33', 'responses': 0}}
+2025-11-08 18:23:32,325 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 18:23:32,453 - DEBUG - Extracted grade distribution: {'A': 8, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,459 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:32,463 - DEBUG - Extracted 4 valuable comments and 2 improvement comments.
+2025-11-08 18:23:32,474 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 1, 'B+': 1, 'B': 0, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:32,477 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.33', 'std_dev': '1.41', 'responses': 1}, 'attendance': {'mean': '2.33', 'std_dev': '1.41', 'responses': 1}}
+2025-11-08 18:23:32,479 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:32,490 - DEBUG - Extracted grade distribution: {'A': 10, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,492 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.50', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:32,494 - DEBUG - Extracted 4 valuable comments and 2 improvement comments.
+2025-11-08 18:23:32,506 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 1, 'B+': 2, 'B': 4, 'B-': 1, 'C+': 2, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,510 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.38', 'std_dev': '0.71', 'responses': 0}, 'attendance': {'mean': '2.38', 'std_dev': '0.71', 'responses': 0}}
+2025-11-08 18:23:32,514 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 18:23:32,681 - DEBUG - Extracted grade distribution: {'A': 6, 'B': 1, 'C': 1, 'D': 1, 'F': 0}
+2025-11-08 18:23:32,685 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.05', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.05', 'responses': 1}}
+2025-11-08 18:23:32,687 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 18:23:32,855 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 1, 'B+': 0, 'B': 2, 'B-': 2, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 1, 'D': 3, 'F': 1}
+2025-11-08 18:23:32,860 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.45', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.45', 'responses': 1}}
+2025-11-08 18:23:32,862 - DEBUG - Extracted 3 valuable comments and 4 improvement comments.
+2025-11-08 18:23:32,870 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 3, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,872 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:32,874 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 18:23:32,883 - DEBUG - Extracted grade distribution: {'A': 11, 'B': 2, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:32,885 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.85', 'std_dev': '0.36', 'responses': 0}, 'attendance': {'mean': '2.85', 'std_dev': '0.36', 'responses': 0}}
+2025-11-08 18:23:32,886 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 18:23:33,506 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:33,514 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '1.89', 'responses': 1}, 'attendance': {'mean': '2.00', 'std_dev': '1.89', 'responses': 1}}
+2025-11-08 18:23:33,520 - DEBUG - Extracted 1 valuable comments and 2 improvement comments.
+2025-11-08 18:23:33,530 - DEBUG - Extracted grade distribution: {'A': 8, 'B': 1, 'C': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:33,532 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.10', 'std_dev': '0.92', 'responses': 0}, 'attendance': {'mean': '2.10', 'std_dev': '0.92', 'responses': 0}}
+2025-11-08 18:23:33,534 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 18:23:33,685 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 2, 'B+': 1, 'B': 1, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:33,690 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.41', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.41', 'responses': 0}}
+2025-11-08 18:23:33,694 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 18:23:33,769 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:33,770 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:33,771 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:33,783 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 3, 'C': 1, 'D': 0, 'F': 0}
+2025-11-08 18:23:33,787 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.63', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.63', 'responses': 0}}
+2025-11-08 18:23:33,790 - DEBUG - Extracted 3 valuable comments and 2 improvement comments.
+2025-11-08 18:23:33,926 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 3, 'B+': 2, 'B': 1, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:33,931 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:33,934 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:33,947 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 2, 'B+': 1, 'B': 4, 'B-': 3, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:33,952 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:33,956 - DEBUG - Extracted 3 valuable comments and 2 improvement comments.
+2025-11-08 18:23:35,211 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 1, 'B+': 0, 'B': 1, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,218 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.82', 'std_dev': '0.29', 'responses': 0}, 'attendance': {'mean': '1.82', 'std_dev': '0.29', 'responses': 0}}
+2025-11-08 18:23:35,228 - DEBUG - Extracted 9 valuable comments and 5 improvement comments.
+2025-11-08 18:23:35,401 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,405 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:35,408 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:35,413 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 2, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:35,415 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:35,416 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:35,424 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 8, 'B+': 1, 'B': 2, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,427 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '1.12', 'responses': 1}, 'attendance': {'mean': '1.50', 'std_dev': '1.12', 'responses': 1}}
+2025-11-08 18:23:35,430 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:35,441 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 0, 'B+': 3, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,445 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.50', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:35,447 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:35,460 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 5, 'B+': 5, 'B': 4, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,465 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:35,470 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:35,478 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:35,480 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:35,481 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:35,499 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 5, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,504 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:35,508 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:35,527 - DEBUG - Extracted grade distribution: {'A': 5, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,537 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.20', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.20', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:35,543 - DEBUG - Extracted 3 valuable comments and 2 improvement comments.
+2025-11-08 18:23:35,909 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,912 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.38', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.38', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:35,914 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 18:23:35,918 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,920 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:35,922 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:35,931 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 3, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:35,934 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.67', 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': '2.67', 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:35,935 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 18:23:35,945 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:35,952 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:35,955 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:35,970 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 5, 'B+': 5, 'B': 5, 'B-': 3, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:35,974 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:35,979 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:35,991 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 6, 'B+': 1, 'B': 1, 'B-': 1, 'C+': 2, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:35,994 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.57', 'std_dev': '0.70', 'responses': 0}, 'attendance': {'mean': '1.57', 'std_dev': '0.70', 'responses': 0}}
+2025-11-08 18:23:35,997 - DEBUG - Extracted 1 valuable comments and 2 improvement comments.
+2025-11-08 18:23:36,014 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:36,020 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.27', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.27', 'responses': 0}}
+2025-11-08 18:23:36,024 - DEBUG - Extracted 10 valuable comments and 8 improvement comments.
+2025-11-08 18:23:36,038 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 0, 'C': 1, 'D': 2, 'F': 0}
+2025-11-08 18:23:36,043 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '1.22', 'responses': 1}, 'attendance': {'mean': '3.00', 'std_dev': '1.22', 'responses': 1}}
+2025-11-08 18:23:36,047 - DEBUG - Extracted 3 valuable comments and 4 improvement comments.
+2025-11-08 18:23:36,059 - DEBUG - Extracted grade distribution: {'A': 3, 'B': 2, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:36,063 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 18:23:36,066 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:36,257 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 1, 'B+': 7, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:36,261 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.40', 'std_dev': '0.92', 'responses': 0}, 'attendance': {'mean': '2.40', 'std_dev': '0.92', 'responses': 0}}
+2025-11-08 18:23:36,264 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 18:23:36,280 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 0, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 18:23:36,284 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:36,288 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:36,925 - DEBUG - Extracted grade distribution: {'A': 4, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:36,929 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:36,932 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 18:23:36,952 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 3, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:36,960 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:36,964 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:36,979 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:36,983 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:36,987 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:37,063 - DEBUG - Extracted grade distribution: {'A': 12, 'A-': 6, 'B+': 1, 'B': 1, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:37,068 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.94', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.94', 'responses': 0}}
+2025-11-08 18:23:37,071 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:37,467 - DEBUG - Extracted grade distribution: {'A': 1, 'A-': 2, 'B+': 1, 'B': 1, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:37,471 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.00', 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': '1.00', 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:37,473 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 18:23:37,486 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 0, 'B+': 0, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:37,492 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:37,495 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 18:23:37,632 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 1, 'B+': 0, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:37,640 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.67', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.67', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:37,645 - DEBUG - Extracted 4 valuable comments and 1 improvement comments.
+2025-11-08 18:23:38,421 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 2, 'B+': 2, 'B': 3, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:38,426 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '4.00', 'std_dev': '0.00', 'responses': 4}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:38,429 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:38,451 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:38,455 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:38,457 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:38,483 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 2, 'C': 1, 'D': 1, 'F': 1}
+2025-11-08 18:23:38,487 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.17', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.17', 'responses': 1}}
+2025-11-08 18:23:38,490 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:38,595 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 0, 'C': 1, 'D': 0, 'F': 0}
+2025-11-08 18:23:38,597 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.50', 'std_dev': '1.00', 'responses': 1}, 'attendance': {'mean': '3.50', 'std_dev': '1.00', 'responses': 1}}
+2025-11-08 18:23:38,599 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:38,765 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:38,767 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:38,767 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:39,177 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 4, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,183 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '1.70', 'responses': 1}, 'attendance': {'mean': '3.00', 'std_dev': '1.70', 'responses': 1}}
+2025-11-08 18:23:39,187 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:39,298 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 2, 'C-': 1, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:39,303 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:39,307 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 18:23:39,395 - DEBUG - Extracted grade distribution: {'A': 5, 'B': 1, 'C': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:39,396 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.38', 'std_dev': '1.69', 'responses': 1}, 'attendance': {'mean': '2.38', 'std_dev': '1.69', 'responses': 1}}
+2025-11-08 18:23:39,398 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:39,496 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 1, 'B+': 1, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,500 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.89', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.89', 'responses': 0}}
+2025-11-08 18:23:39,504 - DEBUG - Extracted 7 valuable comments and 9 improvement comments.
+2025-11-08 18:23:39,543 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 4, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,545 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:39,546 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:39,571 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,576 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:39,579 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:39,587 - DEBUG - Extracted grade distribution: {'A': 10, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,589 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.20', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.20', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:39,591 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 18:23:39,608 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 5, 'B+': 4, 'B': 1, 'B-': 0, 'C+': 1, 'C': 2, 'C-': 1, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:39,613 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:39,617 - DEBUG - Extracted 3 valuable comments and 2 improvement comments.
+2025-11-08 18:23:39,631 - DEBUG - Extracted grade distribution: {'A': 25, 'A-': 0, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,638 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2', 'std_dev': '0.30', 'responses': 0}, 'attendance': {'mean': '2', 'std_dev': '0.30', 'responses': 0}}
+2025-11-08 18:23:39,641 - DEBUG - Extracted 7 valuable comments and 5 improvement comments.
+2025-11-08 18:23:39,647 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 5, 'B+': 3, 'B': 2, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,648 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:39,649 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:39,660 - DEBUG - Extracted grade distribution: {'A': 10, 'B': 4, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:39,662 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.43', 'std_dev': '0.45', 'responses': 0}, 'attendance': {'mean': '2.43', 'std_dev': '0.45', 'responses': 0}}
+2025-11-08 18:23:39,663 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:39,676 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 9, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:39,679 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.13', 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': '2.13', 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:39,682 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 18:23:39,692 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 3, 'B+': 1, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 3}
+2025-11-08 18:23:39,695 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.25', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.25', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:39,698 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:40,776 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 6, 'B+': 4, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:40,781 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:40,783 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:40,924 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 3, 'C': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:40,928 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.00', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.00', 'responses': 1}}
+2025-11-08 18:23:40,931 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:40,993 - DEBUG - Extracted grade distribution: {'A': 3, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:40,997 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.33', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.33', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:40,998 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:41,007 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 5, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:41,009 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:41,012 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:41,055 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:41,057 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:41,058 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:41,369 - DEBUG - Extracted grade distribution: {'A': 18, 'A-': 2, 'B+': 2, 'B': 1, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 2}
+2025-11-08 18:23:41,376 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.88', 'std_dev': '0.33', 'responses': 0}, 'attendance': {'mean': '1.88', 'std_dev': '0.33', 'responses': 0}}
+2025-11-08 18:23:41,382 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:41,723 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 1, 'C': 1, 'D': 0, 'F': 0}
+2025-11-08 18:23:41,728 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:41,731 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:43,498 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 0, 'C': 1, 'D': 0, 'F': 0}
+2025-11-08 18:23:43,502 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.00', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.00', 'responses': 1}}
+2025-11-08 18:23:43,505 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:44,142 - DEBUG - Extracted grade distribution: {'A': 3, 'B': 2, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:44,147 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.49', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.49', 'responses': 0}}
+2025-11-08 18:23:44,150 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:44,160 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 0, 'B+': 5, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:44,163 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.40', 'std_dev': '1.46', 'responses': 1}, 'attendance': {'mean': '1.40', 'std_dev': '1.46', 'responses': 1}}
+2025-11-08 18:23:44,165 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:44,240 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 4, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:44,247 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.50', 'std_dev': '0.87', 'responses': 0}, 'attendance': {'mean': '1.50', 'std_dev': '0.87', 'responses': 0}}
+2025-11-08 18:23:44,252 - DEBUG - Extracted 3 valuable comments and 5 improvement comments.
+2025-11-08 18:23:44,500 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:44,502 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.86', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.86', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:44,505 - DEBUG - Extracted 5 valuable comments and 5 improvement comments.
+2025-11-08 18:23:44,552 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 0, 'B+': 3, 'B': 1, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:44,557 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:44,560 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 18:23:45,068 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 1, 'B': 2, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,071 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.67', 'std_dev': '0.31', 'responses': 0}, 'attendance': {'mean': '1.67', 'std_dev': '0.31', 'responses': 0}}
+2025-11-08 18:23:45,074 - DEBUG - Extracted 4 valuable comments and 2 improvement comments.
+2025-11-08 18:23:45,080 - DEBUG - Extracted grade distribution: {'A': 0, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,082 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:45,083 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:45,111 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 1, 'B+': 2, 'B': 2, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,113 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.14', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.14', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:45,116 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 18:23:45,128 - DEBUG - Extracted grade distribution: {'A': 1, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,133 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:45,136 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:45,149 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 3, 'B+': 3, 'B': 0, 'B-': 2, 'C+': 0, 'C': 3, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:45,155 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:45,159 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:45,175 - DEBUG - Extracted grade distribution: {'A': 28, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,181 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:45,186 - DEBUG - Extracted 5 valuable comments and 4 improvement comments.
+2025-11-08 18:23:45,197 - DEBUG - Extracted grade distribution: {'A': 18, 'A-': 0, 'B+': 0, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,200 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.71', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.71', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:45,202 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 18:23:45,639 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:45,641 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:45,641 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:45,897 - DEBUG - Extracted grade distribution: {'A': 6, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:45,901 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:45,903 - DEBUG - Extracted 1 valuable comments and 0 improvement comments.
+2025-11-08 18:23:46,061 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:46,065 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:46,067 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:46,074 - DEBUG - Extracted grade distribution: {'A': 4, 'B': 2, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:46,077 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '0.47', 'responses': 0}, 'attendance': {'mean': '2.50', 'std_dev': '0.47', 'responses': 0}}
+2025-11-08 18:23:46,078 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:46,244 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 3, 'B+': 4, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:46,247 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:46,251 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:46,270 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 3, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 4}
+2025-11-08 18:23:46,276 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.50', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:46,281 - DEBUG - Extracted 2 valuable comments and 1 improvement comments.
+2025-11-08 18:23:46,286 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:46,287 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:46,288 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:47,155 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 2, 'B+': 0, 'B': 0, 'B-': 3, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:47,160 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:47,163 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 18:23:47,362 - DEBUG - Extracted grade distribution: {'A': 13, 'B': 1, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:47,364 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.14', 'std_dev': '0.26', 'responses': 0}, 'attendance': {'mean': '2.14', 'std_dev': '0.26', 'responses': 0}}
+2025-11-08 18:23:47,366 - DEBUG - Extracted 6 valuable comments and 3 improvement comments.
+2025-11-08 18:23:47,426 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:47,427 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:47,428 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:48,710 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 1, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:48,718 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:48,723 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:48,916 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 2, 'B+': 3, 'B': 2, 'B-': 3, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:48,921 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.31', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.31', 'responses': 1}}
+2025-11-08 18:23:48,924 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 18:23:48,929 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 6, 'B+': 0, 'B': 2, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 18:23:48,931 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:48,932 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:48,946 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 0, 'B+': 1, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 18:23:48,951 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.66', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.66', 'responses': 0}}
+2025-11-08 18:23:48,954 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:48,962 - DEBUG - Extracted grade distribution: {'A': 6, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:48,963 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.17', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '3.17', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:48,966 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:48,977 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 1, 'B+': 2, 'B': 2, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:48,980 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.43', 'std_dev': '0.45', 'responses': 0}, 'attendance': {'mean': '2.43', 'std_dev': '0.45', 'responses': 0}}
+2025-11-08 18:23:48,983 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 18:23:48,994 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 4, 'B+': 3, 'B': 1, 'B-': 2, 'C+': 0, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:48,999 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.50', 'std_dev': '0.97', 'responses': 0}, 'attendance': {'mean': '2.50', 'std_dev': '0.97', 'responses': 0}}
+2025-11-08 18:23:49,002 - DEBUG - Extracted 4 valuable comments and 3 improvement comments.
+2025-11-08 18:23:49,011 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,015 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.36', 'std_dev': '0.29', 'responses': 0}, 'attendance': {'mean': '2.36', 'std_dev': '0.29', 'responses': 0}}
+2025-11-08 18:23:49,017 - DEBUG - Extracted 5 valuable comments and 3 improvement comments.
+2025-11-08 18:23:49,025 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 1, 'B+': 3, 'B': 2, 'B-': 1, 'C+': 0, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,029 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '1.33', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '1.33', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:49,034 - DEBUG - Extracted 2 valuable comments and 3 improvement comments.
+2025-11-08 18:23:49,043 - DEBUG - Extracted grade distribution: {'A': 8, 'B': 2, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,046 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '3.10', 'std_dev': '0.40', 'responses': 0}, 'attendance': {'mean': '3.10', 'std_dev': '0.40', 'responses': 0}}
+2025-11-08 18:23:49,049 - DEBUG - Extracted 7 valuable comments and 7 improvement comments.
+2025-11-08 18:23:49,068 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 0, 'B+': 2, 'B': 3, 'B-': 0, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,075 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.45', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.45', 'responses': 0}}
+2025-11-08 18:23:49,079 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 18:23:49,095 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 3, 'B+': 0, 'B': 3, 'B-': 3, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,104 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.22', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.22', 'responses': 1}}
+2025-11-08 18:23:49,109 - DEBUG - Extracted 1 valuable comments and 2 improvement comments.
+2025-11-08 18:23:49,418 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 6, 'B+': 0, 'B': 2, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,422 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.67', 'std_dev': '0.50', 'responses': 0}, 'attendance': {'mean': '2.67', 'std_dev': '0.50', 'responses': 0}}
+2025-11-08 18:23:49,424 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:49,430 - DEBUG - No table found for grade distribution.
+2025-11-08 18:23:49,432 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:49,433 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:49,441 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 5, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,444 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:49,446 - DEBUG - Extracted 3 valuable comments and 2 improvement comments.
+2025-11-08 18:23:49,461 - DEBUG - Extracted grade distribution: {'A': 3, 'B': 1, 'C': 1, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,465 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.80', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.80', 'responses': 0}}
+2025-11-08 18:23:49,469 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 18:23:49,477 - DEBUG - Extracted grade distribution: {}
+2025-11-08 18:23:49,480 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 18:23:49,482 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 18:23:49,507 - DEBUG - Extracted grade distribution: {'A': 2, 'B': 0, 'C': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,519 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': '2.00', 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:49,526 - DEBUG - Extracted 2 valuable comments and 2 improvement comments.
+2025-11-08 18:23:49,545 - DEBUG - Extracted grade distribution: {'A': 0, 'A-': 13, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 18:23:49,555 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '1.00', 'responses': 1}, 'attendance': {'mean': None, 'std_dev': '1.00', 'responses': 1}}
+2025-11-08 18:23:49,565 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 18:23:49,586 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 0, 'B+': 0, 'B': 3, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 18:23:49,593 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': '0.00', 'responses': 0}, 'attendance': {'mean': None, 'std_dev': '0.00', 'responses': 0}}
+2025-11-08 18:23:49,599 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
