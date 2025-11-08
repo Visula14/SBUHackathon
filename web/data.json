@@ -1,0 +1,13 @@
+{
+  "courses": [
+    {
+      "course_name": "Evaluation Explorer",
+      "professor": "Sharma",
+      "avg_study_hours": null,
+      "total_valuable": 216,
+      "total_improvement": 217,
+      "sample_url": "https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1156/65497",
+      "avg_total_students": 40.53061224489796
+    }
+  ]
+}

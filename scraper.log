@@ -1,5 +1,265 @@
-2025-11-08 16:06:25,681 - INFO - Checking authentication...
-2025-11-08 16:06:26,064 - WARNING - Authentication NOT verified (expected markers not found).
-2025-11-08 16:10:17,859 - INFO - Loaded cookies from cookies.txt into session.
-2025-11-08 16:10:17,860 - INFO - Checking authentication...
-2025-11-08 16:10:18,310 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 16:45:37,460 - INFO - Checking authentication...
+2025-11-08 16:45:38,413 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 16:48:02,534 - INFO - Checking authentication...
+2025-11-08 16:48:03,408 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 16:49:46,258 - INFO - Checking authentication...
+2025-11-08 16:49:47,855 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 16:50:49,806 - INFO - Checking authentication...
+2025-11-08 16:50:51,546 - WARNING - Authentication NOT verified (expected markers not found).
+2025-11-08 16:51:23,117 - INFO - Opening browser to https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1 (login required)
+2025-11-08 16:52:09,530 - ERROR - Fatal error: Page.content: Unable to retrieve content because the page is navigating and changing the content.
+2025-11-08 16:52:59,236 - INFO - Opening browser to https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1 (login required)
+2025-11-08 16:53:24,806 - INFO - Browser fetching listing: https://classie-evals.stonybrook.edu/?currentTerm=ALL&page=1
+2025-11-08 16:53:26,686 - INFO - Found 50 links on page 1 (browser)
+2025-11-08 16:53:26,687 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1156/65497
+2025-11-08 16:53:28,627 - DEBUG - Extracted grade distribution: {'A': 3, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 2, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:28,628 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:28,630 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 16:53:28,631 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 1}
+2025-11-08 16:53:28,838 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1158/88222
+2025-11-08 16:53:30,158 - DEBUG - Extracted grade distribution: {'A': 2, 'A-': 8, 'B+': 4, 'B': 10, 'B-': 9, 'C+': 6, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 16:53:30,159 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:30,162 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:30,162 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 2}
+2025-11-08 16:53:30,365 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1168/87997
+2025-11-08 16:53:31,918 - DEBUG - Extracted grade distribution: {'A': 5, 'A-': 12, 'B+': 11, 'B': 7, 'B-': 5, 'C+': 5, 'C': 5, 'C-': 2, 'D+': 1, 'D': 0, 'F': 1}
+2025-11-08 16:53:31,919 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:31,920 - DEBUG - Extracted 8 valuable comments and 9 improvement comments.
+2025-11-08 16:53:31,921 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 3}
+2025-11-08 16:53:32,135 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/01/LEC/1178/85271
+2025-11-08 16:53:33,269 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 9, 'B+': 9, 'B': 7, 'B-': 2, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 3, 'F': 0}
+2025-11-08 16:53:33,269 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:33,272 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 16:53:33,272 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 4}
+2025-11-08 16:53:33,485 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/30/LEC/1246/65558
+2025-11-08 16:53:34,897 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 2, 'B+': 2, 'B': 0, 'B-': 1, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 16:53:34,898 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:34,901 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 16:53:34,902 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 5}
+2025-11-08 16:53:35,112 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/102/30/LEC/1256/65162
+2025-11-08 16:53:36,669 - DEBUG - Extracted grade distribution: {'A': 4, 'A-': 4, 'B+': 5, 'B': 1, 'B-': 4, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 16:53:36,670 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:36,672 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 16:53:36,674 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 6}
+2025-11-08 16:53:36,883 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1144/48101
+2025-11-08 16:53:38,162 - DEBUG - Extracted grade distribution: {'A': 34, 'A-': 8, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:38,163 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:38,165 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:38,166 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 7}
+2025-11-08 16:53:38,375 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1146/62429
+2025-11-08 16:53:39,715 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 3, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:39,715 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:39,717 - DEBUG - Extracted 6 valuable comments and 6 improvement comments.
+2025-11-08 16:53:39,717 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 8}
+2025-11-08 16:53:39,930 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1154/47693
+2025-11-08 16:53:41,190 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 7, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:41,190 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:41,195 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:41,195 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 9}
+2025-11-08 16:53:41,409 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1158/90323
+2025-11-08 16:53:42,685 - DEBUG - Extracted grade distribution: {'A': 39, 'A-': 13, 'B+': 2, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:42,686 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:42,688 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:42,688 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 10}
+2025-11-08 16:53:42,902 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1164/50225
+2025-11-08 16:53:44,566 - DEBUG - Extracted grade distribution: {'A': 27, 'A-': 12, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:44,566 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:44,570 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:44,571 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 11}
+2025-11-08 16:53:44,780 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1166/65949
+2025-11-08 16:53:45,888 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 1, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:45,889 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:45,891 - DEBUG - Extracted 3 valuable comments and 1 improvement comments.
+2025-11-08 16:53:45,892 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 12}
+2025-11-08 16:53:46,102 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1168/89983
+2025-11-08 16:53:47,563 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 11, 'B+': 9, 'B': 8, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:47,564 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:47,566 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:47,566 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 13}
+2025-11-08 16:53:47,779 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1174/49940
+2025-11-08 16:53:49,135 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 12, 'B+': 8, 'B': 5, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 16:53:49,135 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:49,138 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:49,139 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 14}
+2025-11-08 16:53:49,354 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1178/87160
+2025-11-08 16:53:50,552 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 17, 'B+': 7, 'B': 3, 'B-': 1, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:50,552 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:50,554 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:50,555 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 15}
+2025-11-08 16:53:50,770 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1184/47025
+2025-11-08 16:53:51,981 - DEBUG - Extracted grade distribution: {'A': 29, 'A-': 9, 'B+': 3, 'B': 4, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 16:53:51,981 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:51,983 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:51,983 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 16}
+2025-11-08 16:53:52,199 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1188/86751
+2025-11-08 16:53:53,705 - DEBUG - Extracted grade distribution: {'A': 28, 'A-': 5, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 16:53:53,705 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:53,708 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:53,709 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 17}
+2025-11-08 16:53:53,910 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1194/46564
+2025-11-08 16:53:55,155 - DEBUG - Extracted grade distribution: {'A': 16, 'A-': 16, 'B+': 9, 'B': 5, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 16:53:55,156 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:55,159 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:55,159 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 18}
+2025-11-08 16:53:55,370 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1198/85943
+2025-11-08 16:53:56,547 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 10, 'B+': 13, 'B': 3, 'B-': 0, 'C+': 1, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:56,548 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:56,551 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:53:56,551 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 19}
+2025-11-08 16:53:56,753 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1204/45826
+2025-11-08 16:53:58,217 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 11, 'B+': 6, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 1, 'F': 1}
+2025-11-08 16:53:58,218 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:58,221 - DEBUG - Extracted 0 valuable comments and 0 improvement comments.
+2025-11-08 16:53:58,222 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 20}
+2025-11-08 16:53:58,430 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1208/85836
+2025-11-08 16:53:59,740 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 4, 'B+': 6, 'B': 2, 'B-': 1, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:53:59,741 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:53:59,746 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 16:53:59,746 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 21}
+2025-11-08 16:53:59,957 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1214/45785
+2025-11-08 16:54:01,196 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 14, 'B+': 3, 'B': 1, 'B-': 0, 'C+': 0, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 16:54:01,196 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:01,203 - DEBUG - Extracted 3 valuable comments and 7 improvement comments.
+2025-11-08 16:54:01,204 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 22}
+2025-11-08 16:54:01,415 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1218/86351
+2025-11-08 16:54:02,751 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 6, 'B+': 8, 'B': 2, 'B-': 0, 'C+': 2, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 16:54:02,752 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:02,758 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:02,758 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 23}
+2025-11-08 16:54:02,966 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1224/45778
+2025-11-08 16:54:04,419 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 10, 'B+': 3, 'B': 0, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:04,420 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:04,423 - DEBUG - Extracted 4 valuable comments and 4 improvement comments.
+2025-11-08 16:54:04,423 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 24}
+2025-11-08 16:54:04,627 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1228/85970
+2025-11-08 16:54:07,869 - DEBUG - Extracted grade distribution: {'A': 33, 'A-': 15, 'B+': 3, 'B': 2, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:07,870 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:07,874 - DEBUG - Extracted 6 valuable comments and 8 improvement comments.
+2025-11-08 16:54:07,874 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 25}
+2025-11-08 16:54:08,075 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1234/45663
+2025-11-08 16:54:09,791 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 7, 'B+': 7, 'B': 1, 'B-': 0, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:09,791 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:09,797 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:09,798 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 26}
+2025-11-08 16:54:10,005 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1238/85668
+2025-11-08 16:54:11,381 - DEBUG - Extracted grade distribution: {'A': 30, 'A-': 19, 'B+': 8, 'B': 1, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 1}
+2025-11-08 16:54:11,381 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:11,385 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:11,386 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 27}
+2025-11-08 16:54:11,589 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1244/45412
+2025-11-08 16:54:13,310 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 7, 'B+': 4, 'B': 11, 'B-': 2, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:13,312 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:13,315 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:13,316 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 28}
+2025-11-08 16:54:13,520 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1248/86377
+2025-11-08 16:54:14,936 - DEBUG - Extracted grade distribution: {'A': 21, 'A-': 9, 'B+': 11, 'B': 3, 'B-': 3, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:14,937 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:14,941 - DEBUG - Extracted 8 valuable comments and 10 improvement comments.
+2025-11-08 16:54:14,941 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 29}
+2025-11-08 16:54:15,150 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/01/LEC/1254/45877
+2025-11-08 16:54:16,802 - DEBUG - Extracted grade distribution: {'A': 6, 'A-': 7, 'B+': 4, 'B': 6, 'B-': 3, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 16:54:16,803 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:16,806 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:16,806 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 30}
+2025-11-08 16:54:17,016 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/110/30/LEC/1256/65886
+2025-11-08 16:54:19,022 - DEBUG - No table found for grade distribution.
+2025-11-08 16:54:19,022 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:19,022 - DEBUG - Extracted 0 valuable comments and 1 improvement comments.
+2025-11-08 16:54:19,024 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 31}
+2025-11-08 16:54:19,232 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1154/53097
+2025-11-08 16:54:21,869 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 8, 'B+': 0, 'B': 4, 'B-': 5, 'C+': 2, 'C': 2, 'C-': 3, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 16:54:21,870 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:21,872 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:21,873 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 32}
+2025-11-08 16:54:22,085 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1158/91505
+2025-11-08 16:54:23,805 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 9, 'B+': 7, 'B': 3, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 0, 'D+': 0, 'D': 1, 'F': 3}
+2025-11-08 16:54:23,805 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:23,807 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:23,807 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 33}
+2025-11-08 16:54:24,009 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1164/51587
+2025-11-08 16:54:25,303 - DEBUG - Extracted grade distribution: {'A': 8, 'A-': 4, 'B+': 5, 'B': 4, 'B-': 4, 'C+': 5, 'C': 0, 'C-': 1, 'D+': 0, 'D': 1, 'F': 5}
+2025-11-08 16:54:25,304 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:25,308 - DEBUG - Extracted 9 valuable comments and 10 improvement comments.
+2025-11-08 16:54:25,310 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 34}
+2025-11-08 16:54:25,519 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1168/90932
+2025-11-08 16:54:27,077 - DEBUG - Extracted grade distribution: {'A': 7, 'A-': 4, 'B+': 9, 'B': 2, 'B-': 9, 'C+': 1, 'C': 3, 'C-': 1, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 16:54:27,078 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:27,080 - DEBUG - Extracted 9 valuable comments and 7 improvement comments.
+2025-11-08 16:54:27,080 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 35}
+2025-11-08 16:54:27,287 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1178/88041
+2025-11-08 16:54:28,582 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 12, 'B+': 5, 'B': 2, 'B-': 3, 'C+': 1, 'C': 1, 'C-': 1, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:28,582 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:28,584 - DEBUG - Extracted 6 valuable comments and 7 improvement comments.
+2025-11-08 16:54:28,585 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 36}
+2025-11-08 16:54:28,786 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/118/01/LEC/1184/48157
+2025-11-08 16:54:29,942 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 9, 'B+': 4, 'B': 3, 'B-': 1, 'C+': 1, 'C': 2, 'C-': 1, 'D+': 0, 'D': 0, 'F': 2}
+2025-11-08 16:54:29,942 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:29,944 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:29,945 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 37}
+2025-11-08 16:54:30,157 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1158/82877
+2025-11-08 16:54:32,468 - DEBUG - Extracted grade distribution: {'A': 15, 'A-': 7, 'B+': 9, 'B': 4, 'B-': 5, 'C+': 5, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 4}
+2025-11-08 16:54:32,468 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:32,471 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:32,471 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 38}
+2025-11-08 16:54:32,687 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1174/56073
+2025-11-08 16:54:34,446 - DEBUG - Extracted grade distribution: {'A': 13, 'A-': 9, 'B+': 20, 'B': 14, 'B-': 7, 'C+': 2, 'C': 3, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:34,446 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:34,448 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:34,449 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 39}
+2025-11-08 16:54:34,658 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1178/94615
+2025-11-08 16:54:35,830 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 11, 'B+': 6, 'B': 3, 'B-': 1, 'C+': 0, 'C': 4, 'C-': 2, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:35,831 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:35,834 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:35,836 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 40}
+2025-11-08 16:54:36,044 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1188/89014
+2025-11-08 16:54:37,244 - DEBUG - Extracted grade distribution: {'A': 23, 'A-': 13, 'B+': 25, 'B': 15, 'B-': 0, 'C+': 6, 'C': 2, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:37,245 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:37,247 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:37,247 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 41}
+2025-11-08 16:54:37,448 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1198/87821
+2025-11-08 16:54:38,801 - DEBUG - Extracted grade distribution: {'A': 26, 'A-': 13, 'B+': 18, 'B': 13, 'B-': 6, 'C+': 0, 'C': 4, 'C-': 0, 'D+': 0, 'D': 1, 'F': 0}
+2025-11-08 16:54:38,801 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:38,804 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:38,805 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 42}
+2025-11-08 16:54:39,016 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1208/87587
+2025-11-08 16:54:40,163 - DEBUG - Extracted grade distribution: {'A': 24, 'A-': 9, 'B+': 13, 'B': 22, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:40,165 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:40,174 - DEBUG - Extracted 10 valuable comments and 7 improvement comments.
+2025-11-08 16:54:40,175 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 43}
+2025-11-08 16:54:40,381 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1218/88017
+2025-11-08 16:54:41,624 - DEBUG - Extracted grade distribution: {'A': 19, 'A-': 16, 'B+': 6, 'B': 11, 'B-': 3, 'C+': 5, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:41,624 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:41,631 - DEBUG - Extracted 10 valuable comments and 10 improvement comments.
+2025-11-08 16:54:41,632 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 44}
+2025-11-08 16:54:41,845 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1228/87539
+2025-11-08 16:54:43,071 - DEBUG - Extracted grade distribution: {'A': 11, 'A-': 4, 'B+': 4, 'B': 5, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:43,071 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:43,076 - DEBUG - Extracted 1 valuable comments and 1 improvement comments.
+2025-11-08 16:54:43,077 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 45}
+2025-11-08 16:54:43,279 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1244/56790
+2025-11-08 16:54:56,689 - DEBUG - Extracted grade distribution: {'A': 9, 'A-': 8, 'B+': 4, 'B': 5, 'B-': 3, 'C+': 1, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:54:56,690 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:54:56,693 - DEBUG - Extracted 3 valuable comments and 3 improvement comments.
+2025-11-08 16:54:56,694 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 46}
+2025-11-08 16:54:56,904 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/201/01/LEC/1248/96396
+2025-11-08 16:55:03,283 - DEBUG - Extracted grade distribution: {'A': 17, 'A-': 6, 'B+': 9, 'B': 7, 'B-': 0, 'C+': 2, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:55:03,283 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:55:03,287 - DEBUG - Extracted 5 valuable comments and 7 improvement comments.
+2025-11-08 16:55:03,288 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 47}
+2025-11-08 16:55:03,489 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/209/01/LEC/1144/46603
+2025-11-08 16:55:05,278 - DEBUG - Extracted grade distribution: {'A': 20, 'A-': 0, 'B+': 1, 'B': 0, 'B-': 0, 'C+': 0, 'C': 1, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:55:05,279 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:55:05,283 - DEBUG - Extracted 10 valuable comments and 9 improvement comments.
+2025-11-08 16:55:05,284 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 48}
+2025-11-08 16:55:05,496 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/209/01/LEC/1154/46310
+2025-11-08 16:55:06,755 - DEBUG - Extracted grade distribution: {'A': 14, 'A-': 7, 'B+': 0, 'B': 0, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:55:06,755 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:55:06,757 - DEBUG - Extracted 8 valuable comments and 7 improvement comments.
+2025-11-08 16:55:06,758 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 49}
+2025-11-08 16:55:06,972 - INFO - [browser] Scraping https://classie-evals.stonybrook.edu/Section/details/AAS/209/01/LEC/1168/94271
+2025-11-08 16:55:08,337 - DEBUG - Extracted grade distribution: {'A': 10, 'A-': 8, 'B+': 1, 'B': 1, 'B-': 0, 'C+': 0, 'C': 0, 'C-': 0, 'D+': 0, 'D': 0, 'F': 0}
+2025-11-08 16:55:08,338 - DEBUG - Extracted evaluation scores: {'overall_grade': {'mean': None, 'std_dev': None, 'responses': None}, 'study_hours': {'mean': None, 'std_dev': None, 'responses': None}, 'attendance': {'mean': None, 'std_dev': None, 'responses': None}}
+2025-11-08 16:55:08,343 - DEBUG - Extracted 10 valuable comments and 8 improvement comments.
+2025-11-08 16:55:08,343 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 1, 'link_index': 50}
+2025-11-08 16:55:08,555 - INFO - Wrote checkpoint to scrape_progress.json: {'page': 2, 'link_index': 0}
+2025-11-08 16:55:09,158 - INFO - Browser scrape finished. Closing browser.

@@ -19,6 +19,48 @@ Commands / Quick run
   - python classie_scraper.py
   - Follow interactive prompts (pages, output format). Place `cookies.txt` in project root to reuse a logged-in browser session.
 
+New (quick web UI)
+- A lightweight static web UI is available to explore and rank classes by reported study hours (ease heuristic).
+- Files and commands:
+  - `scripts/generate_data.py` — generates `web/data.json` from `classie_evaluations.csv`.
+  - `web/index.html` — static UI that ranks classes by avg study hours (lower = easier).
+  - `run_server.py` — quick server wrapper to serve the `web/` directory locally.
+
+Quick example:
+- python scripts/generate_data.py
+- python run_server.py 8000
+- Open http://localhost:8000 in your browser
+
+New (browser-mode)
+- The scraper now supports an in-browser scraping mode using Playwright and Firefox. This runs the scraping logic inside a visible Firefox session so you can complete NetID+Duo login interactively without exporting cookies.
+- Requirements: `pip install playwright` and `playwright install firefox` (run once).
+- CLI flags:
+  - `--browser-mode` : run scraping inside an automated browser (Firefox)
+  - `--start-page` / `--end-page` : range of listing pages to scrape (resume-aware)
+  - `--csv-out` : output CSV filename for incremental writes
+
+Quick example (browser-mode):
+- python classie_scraper.py --browser-mode --start-page 1 --end-page 50 --csv-out classie_evaluations.csv
+
+Files produced at runtime (browser-mode)
+- `classie_evaluations.csv` — incremental CSV output
+- `scrape_progress.json` — checkpointing state
+
+New (checkpointed run)
+- The scraper now supports resumable scraping and incremental CSV writes. Progress is saved to `scrape_progress.json` and rows are appended to `classie_evaluations.csv` as they are scraped.
+- CLI flags of interest:
+  - `--use-browser` : open the browser to log in, then import cookies from the browser session (requires `browser-cookie3` to auto-import).
+  - `--pages N` : non-interactive number of listing pages to scrape.
+  - `--format csv|json|both` : output format.
+
+Quick example (interactive login + non-interactive scrape):
+- Run `python classie_scraper.py --use-browser` to open your browser and import cookies after login, then follow prompts to set pages and output format.
+
+Files produced at runtime
+- `classie_evaluations.csv` — incremental CSV output (appended as each course is scraped)
+- `scrape_progress.json` — checkpoint file used to resume interrupted scrapes
+- `debug_auth.html` / `debug_auth.json` — diagnostic dumps when authentication checks fail (created when `--debug` or `--dump` are used)
+
 Directory (top-level)
 - rag2ppt_mvp.py — MVP CLI for repo->pptx
 - classie_scraper.py — Classie evaluations scraper

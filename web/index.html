@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Classie — Ease ranking</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:24px;background:#f7f8fb}
+    h1{margin-bottom:6px}
+    table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #e2e8f0}
+    th,td{padding:10px;border-bottom:1px solid #eef2f7;text-align:left}
+    th{background:#f1f5f9;font-weight:600}
+    tr:hover{background:#f8fafc}
+    .small{font-size:0.9rem;color:#556}
+    .badge{display:inline-block;padding:4px 8px;border-radius:12px;background:#edf2ff;color:#27408b;font-weight:600}
+    #controls{margin:12px 0}
+  </style>
+</head>
+<body>
+  <h1>Classie — Ease ranking</h1>
+  <div class="small">Ranking classes by Ease (lower reported study hours → easier). Data loaded from <code>classie_evaluations.csv</code>.</div>
+  <div id="controls">
+    <label>Show top <input id="topN" type="number" value="25" style="width:70px"/> results</label>
+    &nbsp;&nbsp; <label>Filter: <input id="filter" placeholder="search course code or name"/></label>
+  </div>
+  <div id="summary"></div>
+  <table id="tbl">
+    <thead>
+      <tr><th>Rank</th><th>Course</th><th>Professor</th><th>Avg Study Hours</th><th>#Valuable</th><th>#Improvement</th><th>Sample Comments</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script>
+    async function load() {
+      const res = await fetch('data.json');
+      const data = await res.json();
+      window.DATA = data; render();
+    }
+    function render(){
+      const rows = window.DATA.courses.slice();
+      const filter = document.getElementById('filter').value.toLowerCase().trim();
+      const topN = parseInt(document.getElementById('topN').value) || 25;
+      let filtered = rows.filter(r=>{
+        if(!filter) return true;
+        return (r.course_name||'').toLowerCase().includes(filter) || (r.professor||'').toLowerCase().includes(filter);
+      });
+      // sort by avg_study_hours asc (nulls last)
+      filtered.sort((a,b)=>{
+        const A = a.avg_study_hours; const B = b.avg_study_hours;
+        if(A==null && B==null) return 0;
+        if(A==null) return 1;
+        if(B==null) return -1;
+        return A - B;
+      });
+
+      const tbody = document.querySelector('#tbl tbody'); tbody.innerHTML='';
+      const shown = filtered.slice(0, topN);
+      document.getElementById('summary').innerHTML = `<div class="small">Total courses: ${rows.length}. Showing ${shown.length} entries.</div>`;
+      shown.forEach((r,i)=>{
+        const tr = document.createElement('tr');
+        const sample = '';
+        tr.innerHTML = `<td>${i+1}</td><td><div class="small">${r.course_name||''}</div></td><td class="small">${r.professor||''}</td><td>${r.avg_study_hours==null?'<span class="small">N/A</span>':r.avg_study_hours.toFixed(2)}</td><td>${r.total_valuable}</td><td>${r.total_improvement}</td><td class="small">${escapeHtml(sample)}</td>`;
+        tbody.appendChild(tr);
+      });
+    }
+    function escapeHtml(s){ if(!s) return ''; return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+    document.getElementById('topN').addEventListener('change', render);
+    document.getElementById('filter').addEventListener('input', render);
+    load().catch(e=>{document.getElementById('summary').innerText = 'Failed to load data: '+e});
+  </script>
+</body>
+</html>

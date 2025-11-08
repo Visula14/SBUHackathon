@@ -22,7 +22,18 @@ import logging
 import time
 import re
 import os
+import webbrowser
+import subprocess
+import platform
+from pathlib import Path
+from datetime import datetime
 from http.cookiejar import MozillaCookieJar
+try:
+    from playwright.sync_api import sync_playwright
+    HAVE_PLAYWRIGHT = True
+except Exception:
+    sync_playwright = None  # type: ignore
+    HAVE_PLAYWRIGHT = False
 
 # CONSTANTS
 BASE_URL = "https://classie-evals.stonybrook.edu/"
@@ -53,7 +64,7 @@ class ClassieEvalsScraper:
     Scraper for Classie (Stony Brook University Evaluation Explorer).
     """
 
-    def __init__(self, cookies_path: str = None, debug: bool = False):
+    def __init__(self, cookies_path: Optional[str] = None, debug: bool = False):
         """Initialize requests.Session and optionally load a cookies file.
 
         Args:
@@ -103,6 +114,340 @@ class ClassieEvalsScraper:
             if self.debug:
                 logger.info(f"No cookies file found at {cookies_path}")
 
+    def load_cookies_from_browser(self) -> bool:
+        """Attempt to load cookies from the user's browser (Chrome/Edge/Firefox) using
+        the optional `browser_cookie3` package. Returns True on success, False otherwise.
+        """
+        try:
+            import browser_cookie3
+        except Exception:
+            logger.warning("browser_cookie3 not installed; cannot load cookies from browser.")
+            print("To enable automatic browser cookie loading, install: pip install browser-cookie3")
+            return False
+
+        try:
+            # Try a generic load which picks an available browser
+            jar = browser_cookie3.load()
+        except Exception:
+            try:
+                # Fallbacks
+                jar = browser_cookie3.chrome()
+            except Exception:
+                try:
+                    jar = browser_cookie3.firefox()
+                except Exception:
+                    logger.warning("Failed to load cookies using browser_cookie3 from any supported browser.")
+                    return False
+
+        loaded = 0
+        try:
+            for c in jar:
+                try:
+                    self.session.cookies.set_cookie(c)
+                    loaded += 1
+                except Exception:
+                    val = c.value if c.value is not None else ""
+                    try:
+                        self.session.cookies.set(c.name, val, domain=c.domain, path=c.path)
+                        loaded += 1
+                    except Exception:
+                        self.session.cookies.set(c.name, val)
+                        loaded += 1
+            logger.info(f"Loaded {loaded} cookies from browser into session.")
+            if self.debug:
+                logger.info(f"Session cookies after browser load: {self.session.cookies.get_dict()}")
+            return True
+        except Exception as e:
+            logger.warning(f"Error while importing cookies from browser: {e}")
+            return False
+
+    def _save_checkpoint(self, checkpoint: Dict[str, Any], path: str = "scrape_progress.json") -> None:
+        try:
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump({"checkpoint": checkpoint, "updated": datetime.utcnow().isoformat()}, fh, indent=2)
+            logger.info(f"Wrote checkpoint to {path}: {checkpoint}")
+        except Exception as e:
+            logger.warning(f"Failed to write checkpoint {path}: {e}")
+
+    def _load_checkpoint(self, path: str = "scrape_progress.json") -> Optional[Dict[str, Any]]:
+        try:
+            if not os.path.exists(path):
+                return None
+            with open(path, "r", encoding="utf-8") as fh:
+                obj = json.load(fh)
+            return obj.get("checkpoint") if isinstance(obj, dict) else None
+        except Exception as e:
+            logger.warning(f"Failed to load checkpoint {path}: {e}")
+            return None
+
+    def _write_csv_row(self, row: Dict[str, Any], filename: str = "classie_evaluations.csv") -> None:
+        header = [
+            "Course Code", "Course Name", "URL", "Page", "Link Index", "Total Students",
+            "Grade A", "Grade A-", "Grade B+", "Grade B", "Grade B-",
+            "Grade C+", "Grade C", "Grade C-", "Grade D", "Grade F",
+            "Overall Mean", "Overall StdDev", "Overall Responses",
+            "StudyHours Mean", "StudyHours StdDev", "StudyHours Responses",
+            "Attendance Mean", "Attendance StdDev", "Attendance Responses",
+            "Valuable Comments", "Improvement Comments"
+        ]
+        write_header = not os.path.exists(filename)
+        try:
+            with open(filename, mode="a", newline="", encoding="utf-8") as fh:
+                writer = csv.writer(fh)
+                if write_header:
+                    writer.writerow(header)
+                # prepare row values
+                grades = row.get("grades", {})
+                evals = row.get("evaluations", {})
+                overall = evals.get("overall_grade", {})
+                study = evals.get("study_hours", {})
+                attend = evals.get("attendance", {})
+                csv_row = [
+                    row.get("course_code") or "",
+                    row.get("course_name") or "",
+                    row.get("url") or "",
+                    row.get("page") or "",
+                    row.get("link_index") or "",
+                    row.get("total_students") or 0,
+                    grades.get("A", 0), grades.get("A-", 0), grades.get("B+", 0), grades.get("B", 0), grades.get("B-", 0),
+                    grades.get("C+", 0), grades.get("C", 0), grades.get("C-", 0), grades.get("D", 0), grades.get("F", 0),
+                    overall.get("mean") or "", overall.get("std_dev") or "", overall.get("responses") or "",
+                    study.get("mean") or "", study.get("std_dev") or "", study.get("responses") or "",
+                    attend.get("mean") or "", attend.get("std_dev") or "", attend.get("responses") or "",
+                    " | ".join(row.get("valuable_comments", [])), " | ".join(row.get("improvement_comments", []))
+                ]
+                writer.writerow(csv_row)
+        except Exception as e:
+            logger.error(f"Failed to append row to CSV {filename}: {e}")
+
+    def _open_firefox_window(self, url: str) -> bool:
+        """Attempt to open Firefox new window to url. Returns True if command executed."""
+        try:
+            # Try common install paths on Windows
+            paths = [
+                r"C:\Program Files\Mozilla Firefox\firefox.exe",
+                r"C:\Program Files (x86)\Mozilla Firefox\firefox.exe",
+            ]
+            for p in paths:
+                if os.path.exists(p):
+                    subprocess.Popen([p, "-new-window", url])
+                    return True
+            # fallback to webbrowser
+            try:
+                webbrowser.get("firefox").open_new(url)
+                return True
+            except Exception:
+                # final fallback: open default browser
+                webbrowser.open_new(url)
+                return True
+        except Exception as e:
+            logger.warning(f"Failed to open Firefox window: {e}")
+            return False
+
+    def scrape_range_to_csv(self, start_page: int, end_page: int, csv_filename: str = "classie_evaluations.csv") -> None:
+        """Scrape listing pages from start_page..end_page (inclusive) and append results to csv_filename.
+        Writes a checkpoint after each scraped course so progress can be resumed if interrupted.
+        """
+        checkpoint = self._load_checkpoint() or {}
+        resume_page = checkpoint.get("page", start_page)
+        resume_index = checkpoint.get("link_index", 0)
+
+        for p in range(start_page, end_page + 1):
+            if p < resume_page:
+                logger.info(f"Skipping page {p} (already completed per checkpoint)")
+                continue
+            links = self.get_course_links(page_num=p)
+            if not links:
+                logger.info(f"No links found on page {p}, saving checkpoint and continuing")
+                self._save_checkpoint({"page": p, "link_index": 0})
+                continue
+            for idx, link in enumerate(links):
+                if p == resume_page and idx < resume_index:
+                    continue
+                # scrape detail
+                data = self.scrape_course_details(link)
+                # attach page/link index
+                data["page"] = p
+                data["link_index"] = idx
+                # before writing, detect if the scraped page was actually a login redirect
+                if data.get("course_name") is None and data.get("grades") == {} and not self.authenticated:
+                    # probably redirected to login - save progress and exit
+                    logger.warning(f"Detected logout while scraping {link}. Saving checkpoint and exiting.")
+                    self._save_checkpoint({"page": p, "link_index": idx})
+                    return
+                # write row to CSV
+                self._write_csv_row(data, filename=csv_filename)
+                # save checkpoint after each row
+                self._save_checkpoint({"page": p, "link_index": idx + 1})
+                # polite delay
+                time.sleep(0.5)
+            # page done
+            resume_index = 0
+            self._save_checkpoint({"page": p + 1, "link_index": 0})
+            time.sleep(1.0)
+
+    def scrape_range_in_browser(self, start_page: int, end_page: int, csv_filename: str = "classie_evaluations.csv", profile_dir: str = ".pw_firefox_profile") -> None:
+        """Use Playwright to run Firefox in a visible window, let the user log in interactively,
+        then scrape listing/detail pages by reading the DOM from the browser. This avoids
+        cookie export/import issues because scraping happens inside the browser session.
+
+        Requirements: `pip install playwright` and run `playwright install firefox` once.
+        """
+        if not HAVE_PLAYWRIGHT:
+            logger.error("Playwright is not installed. Install with: pip install playwright && playwright install firefox")
+            print("To use browser automation, install Playwright: pip install playwright; then run: playwright install firefox")
+            return
+
+        profile_dir = os.path.abspath(profile_dir)
+        os.makedirs(profile_dir, exist_ok=True)
+
+        with sync_playwright() as pw:
+            browser = pw.firefox.launch_persistent_context(user_data_dir=profile_dir, headless=False)
+            page = browser.new_page()
+            # Open the listing page and let the user log in manually
+            list_url = f"{BASE_URL}?currentTerm=ALL&page={start_page}"
+            logger.info(f"Opening browser to {list_url} (login required)")
+            page.goto(list_url)
+            print(f"A Firefox window has been opened. Please log in with your NetID/Duo in that window.")
+            input("Press Enter here once you've completed the login in the browser window...")
+
+            # Helper to safely retrieve page content with retries while navigation settles
+            def _safe_get_content(p, retries: int = 6, wait_ms: int = 500):
+                last = None
+                for attempt in range(retries):
+                    try:
+                        p.wait_for_load_state("networkidle", timeout=10000)
+                        last = p.content()
+                        return last
+                    except Exception:
+                        time.sleep(wait_ms / 1000.0)
+                        continue
+                # final attempt
+                try:
+                    return p.content()
+                except Exception as e:
+                    logger.warning(f"_safe_get_content final attempt failed: {e}")
+                    return ""
+
+            # Verify authentication by checking the loaded DOM
+            page.reload()
+            content = _safe_get_content(page)
+            if not ("Course Sections" in content or "/Section/details/" in content):
+                logger.warning("Authentication check failed in browser: listing page does not contain expected markers.")
+                print("Warning: the listing page does not show expected content after login. If you see the login page, please complete authentication in the browser and press Enter to retry.")
+                input("Press Enter to retry authentication check...")
+                page.reload()
+                content = _safe_get_content(page)
+                if not ("Course Sections" in content or "/Section/details/" in content):
+                    logger.error("Authentication still not verified in browser context. Aborting browser scrape.")
+                    browser.close()
+                    return
+
+            # resume checkpointing logic
+            checkpoint = self._load_checkpoint() or {}
+            resume_page = checkpoint.get("page", start_page)
+            resume_index = checkpoint.get("link_index", 0)
+
+            for p in range(start_page, end_page + 1):
+                if p < resume_page:
+                    logger.info(f"Skipping page {p} (per checkpoint)")
+                    continue
+                listing_url = f"{BASE_URL}?currentTerm=ALL&page={p}"
+                logger.info(f"Browser fetching listing: {listing_url}")
+                page.goto(listing_url)
+                page.wait_for_load_state("networkidle")
+                time.sleep(0.5)
+                # gather links via DOM
+                anchors = page.query_selector_all('a[href*="/Section/details/"]')
+                links: List[str] = []
+                for a in anchors:
+                    try:
+                        href = a.get_attribute("href") or ""
+                        if href and href not in links:
+                            full = href if href.startswith("http") else urljoin(BASE_URL, href)
+                            links.append(full)
+                    except Exception:
+                        continue
+
+                logger.info(f"Found {len(links)} links on page {p} (browser)")
+                if not links:
+                    self._save_checkpoint({"page": p, "link_index": 0})
+                    continue
+
+                for idx, link in enumerate(links):
+                    if p == resume_page and idx < resume_index:
+                        continue
+                    logger.info(f"[browser] Scraping {link}")
+                    try:
+                        page.goto(link)
+                        page.wait_for_load_state("networkidle")
+                        time.sleep(0.3)
+                        html = page.content()
+                        soup = BeautifulSoup(html, "lxml")
+
+                        # Parse the same way as scrape_course_details but without doing a network GET
+                        out: Dict[str, Any] = {
+                            "url": link,
+                            "course_code": None,
+                            "course_name": None,
+                            "total_students": None,
+                            "grades": {},
+                            "evaluations": {},
+                            "valuable_comments": [],
+                            "improvement_comments": [],
+                            "num_valuable_comments": 0,
+                            "num_improvement_comments": 0,
+                        }
+                        h1 = soup.find("h1")
+                        if h1:
+                            title_text = h1.get_text(strip=True)
+                            if " - " in title_text:
+                                parts = title_text.split(" - ", 1)
+                                out["course_code"] = parts[0].strip()
+                                out["course_name"] = parts[1].strip()
+                            else:
+                                tokens = title_text.split()
+                                if tokens:
+                                    out["course_code"] = tokens[0]
+                                    out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
+
+                        grades = self.extract_grade_distribution(soup)
+                        out["grades"] = grades
+                        try:
+                            total = sum(int(v) for v in grades.values()) if grades else None
+                        except Exception:
+                            total = None
+                        out["total_students"] = total
+
+                        evaluations = self.extract_evaluation_scores(soup)
+                        out["evaluations"] = evaluations
+
+                        comments = self.extract_student_comments(soup)
+                        out["valuable_comments"] = comments.get("valuable", [])[:5]
+                        out["improvement_comments"] = comments.get("improvements", [])[:5]
+                        out["num_valuable_comments"] = len(comments.get("valuable", []))
+                        out["num_improvement_comments"] = len(comments.get("improvements", []))
+
+                        out["page"] = p
+                        out["link_index"] = idx
+
+                        # write CSV row and checkpoint
+                        self._write_csv_row(out, filename=csv_filename)
+                        self._save_checkpoint({"page": p, "link_index": idx + 1})
+                        time.sleep(0.2)
+                    except Exception as e:
+                        logger.error(f"Error scraping in browser for {link}: {e}")
+                        self._save_checkpoint({"page": p, "link_index": idx})
+                        browser.close()
+                        return
+
+                # page done
+                self._save_checkpoint({"page": p + 1, "link_index": 0})
+                time.sleep(0.6)
+
+            logger.info("Browser scrape finished. Closing browser.")
+            browser.close()
+
     def check_authentication(self) -> bool:
         """Make GET request to BASE_URL and check for markers that suggest the user
         is logged in (e.g., 'Course Sections', 'AAS102', or '/Section/details/').
@@ -124,13 +469,51 @@ class ClassieEvalsScraper:
                 # If debug is enabled, dump the returned HTML and session cookies to help diagnose
                 if getattr(self, "debug", False):
                     try:
-                        debug_path = os.path.join(os.getcwd(), "debug_auth.html")
-                        with open(debug_path, "w", encoding="utf-8") as fh:
+                        # Rich HTML dump with metadata header
+                        debug_html_path = os.path.join(os.getcwd(), "debug_auth.html")
+                        meta = {
+                            "url": getattr(resp, "url", BASE_URL),
+                            "status_code": getattr(resp, "status_code", None),
+                            "headers": {k: v for k, v in resp.headers.items() if k.lower() in ("content-type", "location")},
+                        }
+                        with open(debug_html_path, "w", encoding="utf-8") as fh:
+                            fh.write(f"<!-- DEBUG DUMP\n")
+                            fh.write(json.dumps(meta, indent=2, ensure_ascii=False))
+                            fh.write("\n-->")
                             fh.write(text)
-                        logger.info(f"Wrote debug HTML to {debug_path}")
-                        logger.info(f"Session cookies: {self.session.cookies.get_dict()}")
+                        logger.info(f"Wrote debug HTML to {debug_html_path}")
+
+                        # JSON metadata dump including cookies
+                        debug_json_path = os.path.join(os.getcwd(), "debug_auth.json")
+                        cookie_dict = self.session.cookies.get_dict()
+                        # include cookie attributes for deeper debugging
+                        cookie_list = []
+                        try:
+                            for c in getattr(self.session.cookies, "_cookies", {}).values():
+                                # _cookies is nested by domain/path; iterate to flatten
+                                for path_dict in c.values():
+                                    for cookie in path_dict.values():
+                                        cookie_list.append({
+                                            "name": cookie.name,
+                                            "value": cookie.value,
+                                            "domain": cookie.domain,
+                                            "path": cookie.path,
+                                            "expires": getattr(cookie, "expires", None),
+                                        })
+                        except Exception:
+                            cookie_list = []
+
+                        debug_obj = {
+                            "meta": meta,
+                            "cookies": cookie_dict,
+                            "cookie_list": cookie_list,
+                        }
+                        with open(debug_json_path, "w", encoding="utf-8") as jf:
+                            json.dump(debug_obj, jf, indent=2, ensure_ascii=False)
+                        logger.info(f"Wrote debug JSON to {debug_json_path}")
+                        logger.info(f"Session cookies (dict): {cookie_dict}")
                     except Exception as e:
-                        logger.warning(f"Failed to write debug auth HTML: {e}")
+                        logger.warning(f"Failed to write debug auth files: {e}")
                 return False
         except requests.RequestException as e:
             logger.error(f"Network error while checking authentication: {e}")
@@ -193,7 +576,7 @@ class ClassieEvalsScraper:
                 if not m:
                     return {}
                 excerpt = m.group(0)
-                    mean_m = re.search(r"Mean[:\s]*([0-9]+\.[0-9]+|[0-9]+|[A-F][+-]?)", excerpt, re.IGNORECASE)
+                mean_m = re.search(r"Mean[:\s]*([0-9]+\.[0-9]+|[0-9]+|[A-F][+-]?)", excerpt, re.IGNORECASE)
                 std_m = re.search(r"(Std Dev|Std\. Dev|Standard Deviation)[:\s]*([0-9]+\.[0-9]+|[0-9]+)", excerpt, re.IGNORECASE)
                 resp_m = re.search(r"(Responses|Number responded|N)[:\s]*([0-9]+)", excerpt, re.IGNORECASE)
                 out: Dict[str, Any] = {}
@@ -362,9 +745,12 @@ class ClassieEvalsScraper:
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "lxml")
             for a in soup.find_all("a", href=True):
-                href = a["href"]
+                href = a.get("href")
+                if not href:
+                    continue
+                href = str(href)
                 if "/Section/details/" in href:
-                    full = href if href.startswith("http") else requests.compat.urljoin(BASE_URL, href)
+                    full = href if href.startswith("http") else urljoin(BASE_URL, href)
                     if full not in links:
                         links.append(full)
             logger.info(f"Found {len(links)} course links on page {page_num}.")
@@ -469,13 +855,89 @@ def _prompt_int(prompt_text: str, default: int) -> int:
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Classie Evaluations Scraper")
+    parser.add_argument("--cookies", help="Path to cookies.txt (Netscape format)")
+    parser.add_argument("--debug", action="store_true", help="Enable debug output (dump HTML, list cookies)")
+    parser.add_argument("--dump", action="store_true", help="Always dump the authentication response HTML and metadata to debug files")
+    parser.add_argument("--list-cookies", action="store_true", help="Print loaded cookies to console and exit")
+    parser.add_argument("--use-browser", action="store_true", help="Open default browser to login, then import cookies from the browser session")
+    parser.add_argument("--pages", type=int, help="Number of listing pages to scrape (non-interactive)")
+    parser.add_argument("--start-page", type=int, help="Start page for range scraping (inclusive). If provided, runs resume-able range scrape and exits.")
+    parser.add_argument("--end-page", type=int, help="End page for range scraping (inclusive). If omitted, only start-page will be scraped.")
+    parser.add_argument("--csv-out", type=str, help="Filename for incremental CSV output (default: classie_evaluations.csv)")
+    parser.add_argument("--browser-mode", action="store_true", help="Use Playwright to run scraping inside a browser (Firefox). Requires playwright installed.")
+    parser.add_argument("--format", choices=["csv", "json", "both"], help="Output format (non-interactive)")
+    args = parser.parse_args()
+
     print("=" * 60)
     print("CLASSIE EVALUATIONS SCRAPER v1.0")
     print("=" * 60)
-    scraper = ClassieEvalsScraper()
+    # If --dump is provided, enable debug behavior as well (rich dumps)
+    scraper = ClassieEvalsScraper(cookies_path=args.cookies, debug=(args.debug or args.dump))
+
+    # If user only wants to inspect cookies, list them and exit
+    if args.list_cookies:
+        cd = scraper.session.cookies.get_dict()
+        print("Loaded cookies:")
+        if not cd:
+            print("  (no cookies loaded)")
+        else:
+            for k, v in cd.items():
+                print(f"  {k} = {v}")
+        print("\nTip: use --dump to write the full response HTML and metadata to debug_auth.* files.")
+        return
+
+    # If requested, open the default browser and let the user log in, then import browser cookies
+    if args.use_browser:
+        print(f"Opening browser to {BASE_URL} — please log in, then return here and press Enter to continue...")
+        try:
+            opened = scraper._open_firefox_window(BASE_URL)
+            if not opened:
+                webbrowser.open(BASE_URL)
+        except Exception:
+            print(f"Unable to open browser automatically. Please open {BASE_URL} in your browser and log in.")
+        input("Press Enter after you have logged in in the browser...")
+        ok = scraper.load_cookies_from_browser()
+        if not ok:
+            print("Failed to import cookies from the browser. See message above for how to install the helper package.")
+        else:
+            print("Imported cookies from browser into session. Proceeding to authentication check...")
+    # If the user requested browser-mode, skip the initial requests-based auth check and
+    # launch the Playwright-driven browser flow directly. This allows interactive
+    # NetID/Duo login in the browser and avoids failing early due to missing cookies.
+    if args.browser_mode:
+        if args.start_page is not None:
+            start_pg = int(args.start_page)
+            end_pg = int(args.end_page) if args.end_page is not None else start_pg
+        else:
+            start_pg = _prompt_int("Start page to scrape (default: 1): ", 1)
+            end_pg = _prompt_int("End page to scrape (default: start page): ", start_pg)
+        csv_name = args.csv_out or "classie_evaluations.csv"
+        print(f"Starting browser-mode resumable scrape: pages {start_pg}..{end_pg} -> {csv_name}")
+        scraper.scrape_range_in_browser(start_pg, end_pg, csv_filename=csv_name)
+        print("Browser-mode scrape finished (or checkpoint saved). See classie_evaluations.csv and scrape_progress.json")
+        return
 
     print("Checking authentication...")
     authed = scraper.check_authentication()
+    # If user requested --dump, always ensure the latest response is written even if authed
+    if args.dump and getattr(scraper, "debug", False):
+        # check_authentication already writes debug files when debug is True and markers missing;
+        # but if markers were present we may still want to save the response. To do that, call
+        # BASE_URL and dump explicitly here.
+        try:
+            resp = scraper.session.get(BASE_URL, timeout=15)
+            resp.raise_for_status()
+            dump_path = os.path.join(os.getcwd(), "debug_auth.html")
+            meta = {"url": getattr(resp, "url", BASE_URL), "status_code": resp.status_code}
+            with open(dump_path, "w", encoding="utf-8") as fh:
+                fh.write(f"<!-- DEBUG DUMP\n")
+                fh.write(json.dumps(meta, indent=2, ensure_ascii=False))
+                fh.write("\n-->")
+                fh.write(resp.text)
+            logger.info(f"Wrote forced debug HTML to {dump_path}")
+        except Exception as e:
+            logger.warning(f"Failed to perform forced dump: {e}")
     if not authed:
         print("✗ Unable to verify authentication. Please ensure you are logged in to https://classie-evals.stonybrook.edu/")
         print("Options:")
@@ -489,11 +951,43 @@ def main():
             print("Still not authenticated. Exiting.")
             return
 
-    pages = _prompt_int("How many pages to scrape? (default: 3): ", 3)
-    fmt = input("Output format (csv/json/both, default: csv): ").strip().lower() or "csv"
-    if fmt not in ("csv", "json", "both"):
-        print("Unknown format, defaulting to csv")
-        fmt = "csv"
+    # If start-page is provided, perform the resumable range scrape and exit
+    if args.browser_mode:
+        # Browser-mode: run the Playwright-driven browser scraper
+        if args.start_page is not None:
+            start_pg = int(args.start_page)
+            end_pg = int(args.end_page) if args.end_page is not None else start_pg
+        else:
+            start_pg = _prompt_int("Start page to scrape (default: 1): ", 1)
+            end_pg = _prompt_int("End page to scrape (default: start page): ", start_pg)
+        csv_name = args.csv_out or "classie_evaluations.csv"
+        print(f"Starting browser-mode resumable scrape: pages {start_pg}..{end_pg} -> {csv_name}")
+        scraper.scrape_range_in_browser(start_pg, end_pg, csv_filename=csv_name)
+        print("Browser-mode scrape finished (or checkpoint saved). See classie_evaluations.csv and scrape_progress.json")
+        return
+
+    if args.start_page is not None:
+        start_pg = int(args.start_page)
+        end_pg = int(args.end_page) if args.end_page is not None else start_pg
+        csv_name = args.csv_out or "classie_evaluations.csv"
+        print(f"Starting resumable range scrape: pages {start_pg}..{end_pg} -> {csv_name}")
+        scraper.scrape_range_to_csv(start_pg, end_pg, csv_filename=csv_name)
+        print("Range scrape finished (or checkpoint saved). See classie_evaluations.csv and scrape_progress.json")
+        return
+
+    # Decide pages/format: prefer CLI args, otherwise interactive prompts
+    if args.pages is not None:
+        pages = args.pages
+    else:
+        pages = _prompt_int("How many pages to scrape? (default: 3): ", 3)
+
+    if args.format:
+        fmt = args.format
+    else:
+        fmt = input("Output format (csv/json/both, default: csv): ").strip().lower() or "csv"
+        if fmt not in ("csv", "json", "both"):
+            print("Unknown format, defaulting to csv")
+            fmt = "csv"
 
     print(f"\nStarting scrape: {pages} pages, {fmt} format\n")
     start = time.time()

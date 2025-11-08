@@ -47,3 +47,55 @@ How to verify:
 ---
 
 Assistant note: This file is append-only. Whenever I modify the repository (create, edit, or remove files) I will append a new dated entry here describing the change, why, files changed, and how to verify. If you want entries in a different format (more/less detail), tell me and I will adapt future entries accordingly.
+
+2025-11-08 (assistant) — Add single-window scrape driver, checkpointing, and CSV append
+What changed:
+- Implemented resumable scraping helpers in `classie_scraper.py`:
+	- `_save_checkpoint` / `_load_checkpoint` to persist progress to `scrape_progress.json`.
+	- `_write_csv_row` to append scraped course rows incrementally to `classie_evaluations.csv`.
+	- `_open_firefox_window` helper to open a Firefox window on Windows (with safe fallbacks).
+	- `scrape_range_to_csv(start_page, end_page, csv_filename)` orchestrates scraping a page range,
+		writes rows as they are scraped, and saves checkpoints after each course so the job can resume on logout/interrupt.
+Why:
+- The site requires an interactive NetID/Duo login; checkpointing and incremental CSV writes make long-running scrapes robust to session expiry.
+Files added/edited:
+- Edited: `classie_scraper.py` (added checkpointing, CSV append, Firefox open helper, and range-scraping driver).
+How to verify:
+- Run `python classie_scraper.py --use-browser` and follow prompts to log in; then use the new helpers by calling the `scrape_range_to_csv` method in-script or via future CLI flags. Inspect `classie_evaluations.csv` and `scrape_progress.json` while running to confirm incremental writes.
+
+2025-11-08 (assistant) — Add Playwright browser-mode for in-browser scraping
+What changed:
+- Added `scrape_range_in_browser(...)` to `classie_scraper.py` which uses Playwright to open Firefox in a visible window and scrape pages from the browser DOM. This avoids cookie export/import issues by running inside the authenticated browser session.
+- Added CLI flag `--browser-mode` to run the Playwright-driven flow. The flow supports resume via `scrape_progress.json` and incremental CSV writes.
+Why:
+- The previous cookie-based approach failed for some sessions due to SSO/Duo complexity. Running inside a logged-in browser session is more robust and supports interactive Duo flows.
+Files added/edited:
+- Edited: `classie_scraper.py` (added Playwright-based scrape_range_in_browser and CLI wiring `--browser-mode`).
+How to verify:
+- Install Playwright: `pip install playwright` then `playwright install firefox`.
+- Run: `python classie_scraper.py --browser-mode --start-page 1 --end-page 10 --csv-out classie_evaluations.csv`.
+- When the Firefox window opens, log in with NetID/Duo. Press Enter in the terminal to continue. Confirm incremental CSV rows and `scrape_progress.json` updates as scraping progresses.
+
+2025-11-08 (assistant) — Add quick web UI to rank classes by ease
+What changed:
+Why:
+Files added/edited:
+How to verify:
+
+2025-11-08 (assistant) — Fix and replace `scripts/generate_data.py`; group by professor
+What changed:
+- Replaced a corrupted/malformed `scripts/generate_data.py` with a clean implementation.
+- The new generator aggregates `classie_evaluations.csv` by course name and heuristically
+	extracts professor names from student comment fragments (searches for Prof/Professor/Dr.).
+Why:
+- The previous generator became corrupted during iterative edits and produced syntax errors.
+- This replacement restores reliable data generation for the web UI and groups results by
+	(course_name, professor) as requested.
+Files added/edited:
+- Edited: `scripts/generate_data.py`
+How to verify:
+- Run `python scripts/generate_data.py` to produce `web/data.json`.
+- Open `web/data.json` and confirm entries include `professor` and `avg_study_hours` fields.
+Notes / Next:
+- If you'd like grouping by course section or course code instead of course name, I can update the generator to use `(Course Code, Course Name, Section)` as the grouping key.
+
