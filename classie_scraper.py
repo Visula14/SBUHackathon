@@ -162,9 +162,24 @@ class ClassieEvalsScraper:
             return False
 
     def _save_checkpoint(self, checkpoint: Dict[str, Any], path: str = "scrape_progress.json") -> None:
+        # Write checkpoint atomically: write to a temp file and replace
+        tmp_path = f"{path}.tmp"
+        payload = {"checkpoint": checkpoint, "updated": datetime.utcnow().isoformat()}
         try:
-            with open(path, "w", encoding="utf-8") as fh:
-                json.dump({"checkpoint": checkpoint, "updated": datetime.utcnow().isoformat()}, fh, indent=2)
+            with open(tmp_path, "w", encoding="utf-8") as fh:
+                json.dump(payload, fh, indent=2)
+                fh.flush()
+                try:
+                    os.fsync(fh.fileno())
+                except Exception:
+                    # os.fsync may not be available on some platforms/FS; ignore if it fails
+                    pass
+            # Atomic replace
+            try:
+                os.replace(tmp_path, path)
+            except Exception:
+                # Fallback to rename
+                os.rename(tmp_path, path)
             logger.info(f"Wrote checkpoint to {path}: {checkpoint}")
         except Exception as e:
             logger.warning(f"Failed to write checkpoint {path}: {e}")
@@ -235,39 +250,62 @@ class ClassieEvalsScraper:
         resume_page = checkpoint.get("page", start_page)
         resume_index = checkpoint.get("link_index", 0)
 
-        for p in range(start_page, end_page + 1):
-            if p < resume_page:
-                logger.info(f"Skipping page {p} (already completed per checkpoint)")
-                continue
-            links = self.get_course_links(page_num=p)
-            if not links:
-                logger.info(f"No links found on page {p}, saving checkpoint and continuing")
-                self._save_checkpoint({"page": p, "link_index": 0})
-                continue
-            for idx, link in enumerate(links):
-                if p == resume_page and idx < resume_index:
+        # Defensive tracking so we can persist a checkpoint on unexpected exceptions
+        curr_p = None
+        curr_idx: Optional[int] = None
+        try:
+            for p in range(start_page, end_page + 1):
+                curr_p = p
+                if p < resume_page:
+                    logger.info(f"Skipping page {p} (already completed per checkpoint)")
                     continue
-                # scrape detail
-                data = self.scrape_course_details(link)
-                # attach page/link index
-                data["page"] = p
-                data["link_index"] = idx
-                # before writing, detect if the scraped page was actually a login redirect
-                if data.get("course_name") is None and data.get("grades") == {} and not self.authenticated:
-                    # probably redirected to login - save progress and exit
-                    logger.warning(f"Detected logout while scraping {link}. Saving checkpoint and exiting.")
-                    self._save_checkpoint({"page": p, "link_index": idx})
-                    return
-                # write row to CSV
-                self._write_csv_row(data, filename=csv_filename)
-                # save checkpoint after each row
-                self._save_checkpoint({"page": p, "link_index": idx + 1})
-                # polite delay
-                time.sleep(0.5)
-            # page done
-            resume_index = 0
-            self._save_checkpoint({"page": p + 1, "link_index": 0})
-            time.sleep(1.0)
+                links = self.get_course_links(page_num=p)
+                if not links:
+                    logger.info(f"No links found on page {p}, saving checkpoint and continuing")
+                    self._save_checkpoint({"page": p, "link_index": 0})
+                    continue
+                for idx, link in enumerate(links):
+                    curr_idx = idx
+                    if p == resume_page and idx < resume_index:
+                        continue
+                    # scrape detail
+                    try:
+                        data = self.scrape_course_details(link)
+                    except Exception as e:
+                        logger.error(f"Error scraping detail {link}: {e}")
+                        # Save checkpoint pointing to this link so we can retry
+                        self._save_checkpoint({"page": p, "link_index": idx})
+                        raise
+                    # attach page/link index
+                    data["page"] = p
+                    data["link_index"] = idx
+                    # before writing, detect if the scraped page was actually a login redirect
+                    if data.get("course_name") is None and data.get("grades") == {} and not self.authenticated:
+                        # probably redirected to login - save progress and exit
+                        logger.warning(f"Detected logout while scraping {link}. Saving checkpoint and exiting.")
+                        self._save_checkpoint({"page": p, "link_index": idx})
+                        return
+                    # write row to CSV
+                    self._write_csv_row(data, filename=csv_filename)
+                    # save checkpoint after each row
+                    self._save_checkpoint({"page": p, "link_index": idx + 1})
+                    # polite delay
+                    time.sleep(0.5)
+                # page done
+                resume_index = 0
+                curr_idx = None
+                self._save_checkpoint({"page": p + 1, "link_index": 0})
+                time.sleep(1.0)
+        except Exception as e:
+            # ensure we persist the last known position
+            try:
+                if curr_p is not None:
+                    ck = {"page": curr_p, "link_index": (curr_idx if curr_idx is not None else 0)}
+                    self._save_checkpoint(ck)
+            except Exception:
+                logger.warning("Failed to persist checkpoint during exception handling.")
+            logger.error(f"Aborting range scrape due to unexpected error: {e}")
+            raise
 
     def scrape_range_in_browser(self, start_page: int, end_page: int, csv_filename: str = "classie_evaluations.csv", profile_dir: str = ".pw_firefox_profile") -> None:
         """Use Playwright to run Firefox in a visible window, let the user log in interactively,
@@ -357,114 +395,127 @@ class ClassieEvalsScraper:
                     self._save_checkpoint({"page": p, "link_index": 0})
                     continue
 
-                for idx, link in enumerate(links):
-                    if p == resume_page and idx < resume_index:
-                        continue
-                    logger.info(f"[browser] Scraping {link}")
-                    try:
-                        page.goto(link)
-                        page.wait_for_load_state("networkidle")
-                        time.sleep(0.3)
-                        html = page.content()
-                        soup = BeautifulSoup(html, "lxml")
-
-                        # Parse the same way as scrape_course_details but without doing a network GET
-                        out: Dict[str, Any] = {
-                            "url": link,
-                            "course_code": None,
-                            "course_name": None,
-                            "total_students": None,
-                            "grades": {},
-                            "evaluations": {},
-                            "valuable_comments": [],
-                            "improvement_comments": [],
-                            "num_valuable_comments": 0,
-                            "num_improvement_comments": 0,
-                        }
-                        h1 = soup.find("h1")
-                        # Prefer URL-based extraction for prefix/number/section when available
+                # browser scraping loop: track current index so we can persist on error
+                curr_idx: Optional[int] = None
+                try:
+                    for idx, link in enumerate(links):
+                        curr_idx = idx
+                        if p == resume_page and idx < resume_index:
+                            continue
+                        logger.info(f"[browser] Scraping {link}")
                         try:
-                            from urllib.parse import urlparse
-                            p = urlparse(link)
-                            parts = [seg for seg in p.path.split('/') if seg]
-                            if 'Section' in parts and 'details' in parts:
-                                i = parts.index('details')
-                                if len(parts) > i + 3:
-                                    prefix = parts[i+1]
-                                    number = parts[i+2]
-                                    section = parts[i+3]
-                                    out['course_prefix'] = prefix.upper()
-                                    out['course_number'] = number
-                                    out['course_section'] = section
-                                    out['course_code'] = f"{prefix.upper()}{number}"
-                        except Exception:
-                            pass
-                        # Prefer structured fields: H2 => course title, H3 => instructor
-                        h2 = soup.find("h2")
-                        h3 = soup.find("h3")
-                        if h2:
-                            out["course_name"] = h2.get_text(strip=True)
-                        if h3:
-                            out["instructor"] = h3.get_text(strip=True)
+                            page.goto(link)
+                            page.wait_for_load_state("networkidle")
+                            time.sleep(0.3)
+                            html = page.content()
+                            soup = BeautifulSoup(html, "lxml")
 
-                        if h1:
-                            title_text = h1.get_text(" ", strip=True)
-                            compact = re.sub(r"\s+", "", title_text)
-                            m = re.search(r"([A-Z]{2,5})(\d{3})[- ]?(\d{2})", compact, re.IGNORECASE)
-                            if m:
-                                prefix = m.group(1).upper()
-                                number = m.group(2)
-                                section = m.group(3)
-                                out["course_prefix"] = prefix
-                                out["course_number"] = number
-                                out["course_section"] = section
-                                out["course_code"] = f"{prefix}{number}"
-                                # If course title wasn't found in H2, fall back to remaining H1 tokens
-                                if not out.get("course_name"):
-                                    # Deduce name from H1 by removing the code token
-                                    rest = re.sub(re.escape(m.group(0)), "", compact)
-                                    out["course_name"] = rest or out.get("course_name")
-                            else:
-                                # Fallback: split H1 on ' - '
-                                if " - " in title_text:
-                                    parts = title_text.split(" - ", 1)
-                                    out["course_code"] = parts[0].strip()
-                                    out["course_name"] = parts[1].strip()
+                            # Parse the same way as scrape_course_details but without doing a network GET
+                            out: Dict[str, Any] = {
+                                "url": link,
+                                "course_code": None,
+                                "course_name": None,
+                                "total_students": None,
+                                "grades": {},
+                                "evaluations": {},
+                                "valuable_comments": [],
+                                "improvement_comments": [],
+                                "num_valuable_comments": 0,
+                                "num_improvement_comments": 0,
+                            }
+                            h1 = soup.find("h1")
+                            # Prefer URL-based extraction for prefix/number/section when available
+                            try:
+                                from urllib.parse import urlparse
+                                purl = urlparse(link)
+                                parts = [seg for seg in purl.path.split('/') if seg]
+                                if 'Section' in parts and 'details' in parts:
+                                    i = parts.index('details')
+                                    if len(parts) > i + 3:
+                                        prefix = parts[i+1]
+                                        number = parts[i+2]
+                                        section = parts[i+3]
+                                        out['course_prefix'] = prefix.upper()
+                                        out['course_number'] = number
+                                        out['course_section'] = section
+                                        out['course_code'] = f"{prefix.upper()}{number}"
+                            except Exception:
+                                pass
+                            # Prefer structured fields: H2 => course title, H3 => instructor
+                            h2 = soup.find("h2")
+                            h3 = soup.find("h3")
+                            if h2:
+                                out["course_name"] = h2.get_text(strip=True)
+                            if h3:
+                                out["instructor"] = h3.get_text(strip=True)
+
+                            if h1:
+                                title_text = h1.get_text(" ", strip=True)
+                                compact = re.sub(r"\s+", "", title_text)
+                                m = re.search(r"([A-Z]{2,5})(\d{3})[- ]?(\d{2})", compact, re.IGNORECASE)
+                                if m:
+                                    prefix = m.group(1).upper()
+                                    number = m.group(2)
+                                    section = m.group(3)
+                                    out["course_prefix"] = prefix
+                                    out["course_number"] = number
+                                    out["course_section"] = section
+                                    out["course_code"] = f"{prefix}{number}"
+                                    # If course title wasn't found in H2, fall back to remaining H1 tokens
+                                    if not out.get("course_name"):
+                                        rest = re.sub(re.escape(m.group(0)), "", compact)
+                                        out["course_name"] = rest or out.get("course_name")
                                 else:
-                                    tokens = title_text.split()
-                                    if tokens:
-                                        out["course_code"] = tokens[0]
-                                        out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
+                                    # Fallback: split H1 on ' - '
+                                    if " - " in title_text:
+                                        parts = title_text.split(" - ", 1)
+                                        out["course_code"] = parts[0].strip()
+                                        out["course_name"] = parts[1].strip()
+                                    else:
+                                        tokens = title_text.split()
+                                        if tokens:
+                                            out["course_code"] = tokens[0]
+                                            out["course_name"] = " ".join(tokens[1:]) if len(tokens) > 1 else title_text
 
-                        grades = self.extract_grade_distribution(soup)
-                        out["grades"] = grades
-                        try:
-                            total = sum(int(v) for v in grades.values()) if grades else None
-                        except Exception:
-                            total = None
-                        out["total_students"] = total
+                            grades = self.extract_grade_distribution(soup)
+                            out["grades"] = grades
+                            try:
+                                total = sum(int(v) for v in grades.values()) if grades else None
+                            except Exception:
+                                total = None
+                            out["total_students"] = total
 
-                        evaluations = self.extract_evaluation_scores(soup)
-                        out["evaluations"] = evaluations
+                            evaluations = self.extract_evaluation_scores(soup)
+                            out["evaluations"] = evaluations
 
-                        comments = self.extract_student_comments(soup)
-                        out["valuable_comments"] = comments.get("valuable", [])[:5]
-                        out["improvement_comments"] = comments.get("improvements", [])[:5]
-                        out["num_valuable_comments"] = len(comments.get("valuable", []))
-                        out["num_improvement_comments"] = len(comments.get("improvements", []))
+                            comments = self.extract_student_comments(soup)
+                            out["valuable_comments"] = comments.get("valuable", [])[:5]
+                            out["improvement_comments"] = comments.get("improvements", [])[:5]
+                            out["num_valuable_comments"] = len(comments.get("valuable", []))
+                            out["num_improvement_comments"] = len(comments.get("improvements", []))
 
-                        out["page"] = p
-                        out["link_index"] = idx
+                            out["page"] = p
+                            out["link_index"] = idx
 
-                        # write CSV row and checkpoint
-                        self._write_csv_row(out, filename=csv_filename)
-                        self._save_checkpoint({"page": p, "link_index": idx + 1})
-                        time.sleep(0.2)
-                    except Exception as e:
-                        logger.error(f"Error scraping in browser for {link}: {e}")
-                        self._save_checkpoint({"page": p, "link_index": idx})
-                        browser.close()
-                        return
+                            # write CSV row and checkpoint
+                            self._write_csv_row(out, filename=csv_filename)
+                            self._save_checkpoint({"page": p, "link_index": idx + 1})
+                            time.sleep(0.2)
+                        except Exception as e:
+                            logger.error(f"Error scraping in browser for {link}: {e}")
+                            # persist the checkpoint to allow resuming at this link
+                            self._save_checkpoint({"page": p, "link_index": (curr_idx if curr_idx is not None else 0)})
+                            browser.close()
+                            return
+                except Exception as outer_e:
+                    # ensure we persist progress for this page if something unexpected happens
+                    try:
+                        self._save_checkpoint({"page": p, "link_index": (curr_idx if curr_idx is not None else 0)})
+                    except Exception:
+                        logger.warning("Failed to persist checkpoint for browser loop exception.")
+                    logger.error(f"Aborting browser scrape for page {p} due to error: {outer_e}")
+                    browser.close()
+                    return
 
                 # page done
                 self._save_checkpoint({"page": p + 1, "link_index": 0})
