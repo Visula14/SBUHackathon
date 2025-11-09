@@ -17,6 +17,7 @@ import asyncio
 import csv
 import os
 import time
+import json
 from typing import List
 from urllib.parse import urljoin
 import re
@@ -237,6 +238,21 @@ async def worker_loop(page, assigned_pages: List[int], out_path: str, worker_id:
                 print(f"[worker {worker_id}] Error scraping {link}: {e}")
                 continue
 
+        # Report completion of this listing page and which page is next for this worker
+        try:
+            curr_idx_in_assigned = assigned_pages.index(pnum)
+            if curr_idx_in_assigned + 1 < len(assigned_pages):
+                next_page = assigned_pages[curr_idx_in_assigned + 1]
+            else:
+                next_page = None
+        except Exception:
+            next_page = None
+
+        if next_page:
+            print(f"[worker {worker_id}] Completed page {pnum}; next page {next_page}")
+        else:
+            print(f"[worker {worker_id}] Completed page {pnum}; no more pages assigned to this worker")
+
     fh.close()
     print(f"[worker {worker_id}] finished. Wrote {out_path}")
 
@@ -340,6 +356,33 @@ def main():
     # basic validation
     if args.start_page < 1 or args.end_page < args.start_page:
         parser.error("Invalid page range")
+
+    # If a checkpoint exists, print a suggested resume command (use 5 tabs as preferred)
+    progress_path = "scrape_progress.json"
+    try:
+        if os.path.exists(progress_path):
+            with open(progress_path, "r", encoding="utf-8") as pf:
+                obj = json.load(pf)
+            # checkpoint may be nested under 'checkpoint'
+            ck = obj.get("checkpoint") if isinstance(obj, dict) and "checkpoint" in obj else obj
+            suggested_page = None
+            suggested_worker = None
+            if isinstance(ck, dict):
+                suggested_page = ck.get("page")
+                suggested_worker = ck.get("worker")
+            if suggested_page:
+                suggested_cmd = (
+                    f"python .\\scripts\\parallel_browser_tabs.py --start-page {suggested_page} --end-page {args.end_page} "
+                    f"--tabs 5 --out {args.out} --profile {args.profile} --fast"
+                )
+                print("\nDetected existing checkpoint in scrape_progress.json:")
+                print(f"  page: {suggested_page}, worker: {suggested_worker}")
+                print("Recommended resume command (5 tabs, fast mode):")
+                print(suggested_cmd)
+                print("\nYou can run the above command to resume from the checkpoint.\n")
+    except Exception:
+        # don't error out if checkpoint parsing fails; just continue
+        pass
 
     asyncio.run(main_async(args))
 
