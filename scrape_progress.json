@@ -1,8 +1,8 @@
 {
   "checkpoint": {
-    "page": 1012,
-    "worker": 38,
-    "timestamp": "2025-11-08T20:03:10",
+    "page": 1245,
+    "worker": 5,
+    "timestamp": "2025-11-08T20:42:40",
     "reason": "zero_links_detected"
   }
 }
