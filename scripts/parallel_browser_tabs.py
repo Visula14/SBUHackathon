@@ -52,7 +52,7 @@ HEADER = [
 ]
 
 
-async def worker_loop(page, assigned_pages: List[int], out_path: str, worker_id: int, scraper: ClassieEvalsScraper):
+async def worker_loop(page, assigned_pages: List[int], out_path: str, worker_id: int, scraper: ClassieEvalsScraper, fast: bool = False):
     """Run scraping on a single Playwright Page for the assigned listing pages."""
     # Ensure directory exists for out_path
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
@@ -66,8 +66,13 @@ async def worker_loop(page, assigned_pages: List[int], out_path: str, worker_id:
         listing_url = f"{BASE_URL}?currentTerm=ALL&page={pnum}"
         try:
             await page.goto(listing_url)
-            await page.wait_for_load_state("networkidle")
-            await asyncio.sleep(0.2)
+            # fast mode: wait for load only and shorter sleeps; otherwise wait for network idle
+            if fast:
+                await page.wait_for_load_state("load")
+                await asyncio.sleep(0.05)
+            else:
+                await page.wait_for_load_state("networkidle")
+                await asyncio.sleep(0.2)
         except Exception as e:
             print(f"[worker {worker_id}] Failed to load listing {listing_url}: {e}")
             continue
@@ -86,12 +91,42 @@ async def worker_loop(page, assigned_pages: List[int], out_path: str, worker_id:
 
         print(f"[worker {worker_id}] Page {pnum}: found {len(links)} links")
 
+        # If we find zero links, assume session expired / logged out. Save checkpoint and exit
+        if len(links) == 0:
+            ck = {
+                "checkpoint": {
+                    "page": pnum,
+                    "worker": worker_id,
+                    "timestamp": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                    "reason": "zero_links_detected"
+                }
+            }
+            try:
+                with open("scrape_progress.json", "w", encoding="utf-8") as fh:
+                    import json
+
+                    json.dump(ck, fh, indent=2)
+                print(f"[worker {worker_id}] Zero links detected on page {pnum}. Wrote checkpoint to scrape_progress.json and exiting.")
+            except Exception as e:
+                print(f"[worker {worker_id}] Failed to write checkpoint: {e}")
+            # Exit the process so user can re-authenticate and then resume
+            raise SystemExit(2)
+
         for idx, (link, anchor_text) in enumerate(links):
             try:
                 await page.goto(link)
-                await page.wait_for_load_state("networkidle")
-                await asyncio.sleep(0.15)
-                html = await page.content()
+                if fast:
+                    await page.wait_for_load_state("load")
+                    await asyncio.sleep(0.03)
+                    # inner_html on body is typically smaller than full content()
+                    try:
+                        html = await page.locator("body").inner_html()
+                    except Exception:
+                        html = await page.content()
+                else:
+                    await page.wait_for_load_state("networkidle")
+                    await asyncio.sleep(0.15)
+                    html = await page.content()
                 soup = BeautifulSoup(html, "lxml")
 
                 out = {
@@ -260,7 +295,7 @@ async def main_async(args):
         for i in range(num_workers):
             if not chunks[i]:
                 continue
-            task = asyncio.create_task(worker_loop(tabs[i], chunks[i], part_files[i], i, scraper))
+            task = asyncio.create_task(worker_loop(tabs[i], chunks[i], part_files[i], i, scraper, fast=args.fast))
             tasks.append(task)
 
         # wait for all workers
@@ -299,6 +334,7 @@ def main():
     parser.add_argument("--tabs", type=int, default=20, help="Number of browser tabs/workers to use")
     parser.add_argument("--out", type=str, default="classie_evaluations.csv", help="Final merged CSV output path")
     parser.add_argument("--profile", type=str, default=".pw_parallel_profile", help="Playwright persistent profile dir to reuse login")
+    parser.add_argument("--fast", action="store_true", help="Enable fast mode: shorter waits and smaller DOM fetches")
     args = parser.parse_args()
 
     # basic validation
