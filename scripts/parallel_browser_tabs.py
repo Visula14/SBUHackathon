@@ -225,25 +225,35 @@ async def main_async(args):
     async with async_playwright() as pw:
         browser = await pw.firefox.launch_persistent_context(user_data_dir=profile_dir, headless=False)
 
-        # create pages (tabs)
+        # create only the first page (tab) for interactive login
         tabs = []
-        for i in range(num_workers):
-            pg = await browser.new_page()
-            tabs.append(pg)
-
-        # Open listing on first tab and prompt user to log in once
         first_listing = f"{BASE_URL}?currentTerm=ALL&page={args.start_page}"
         print(f"Opening browser to {first_listing} for interactive login (please log in once in the opened window)")
-        await tabs[0].goto(first_listing)
-        await tabs[0].wait_for_load_state("networkidle")
-        # wait for user to press Enter in terminal after completing login
-        loop = asyncio.get_event_loop()
-        await loop.run_in_executor(None, input, "After you have logged in in the browser window, press Enter here to continue...")
+        pg0 = await browser.new_page()
+        tabs.append(pg0)
+        await pg0.goto(first_listing)
+        await pg0.wait_for_load_state("networkidle")
 
-        # verify authentication by checking listing content on first tab
-        content = await tabs[0].content()
-        if not ("Course Sections" in content or "/Section/details/" in content):
-            print("Warning: listing page does not contain expected markers after login. Continuing anyway — pages may fail if not authenticated.")
+        # Wait loop: ask the user to log in, then press Enter. If markers aren't present,
+        # let them retry or continue explicitly.
+        loop = asyncio.get_event_loop()
+        while True:
+            await loop.run_in_executor(None, input, "After you have logged in in the browser window, press Enter here to continue...")
+            content = await pg0.content()
+            if ("Course Sections" in content) or ("/Section/details/" in content):
+                print("Login appears successful (found listing markers). Proceeding to spawn worker tabs...")
+                break
+            # If markers not found, prompt user to retry or continue anyway
+            resp = input("Listing page does not show expected markers (not logged in?).\nPress Enter to retry after logging in, or type 'c' then Enter to continue anyway: ").strip().lower()
+            if resp == "c":
+                print("Continuing despite missing markers. Pages may fail if not authenticated.")
+                break
+            print("Retrying check: please complete login in the opened browser tab, then press Enter.")
+
+        # now that login is handled (or user chose to continue), create the remaining worker tabs
+        for i in range(1, num_workers):
+            pg = await browser.new_page()
+            tabs.append(pg)
 
         # launch worker tasks
         tasks = []
